@@ -46,6 +46,14 @@ export interface LegalDocument {
   meta: { title: string; description: string; path: string };
 }
 
+/** Shared labels used by the LegalPage component on every legal document. */
+export const legalUi = {
+  emailLabel: 'Email',
+  phoneLabel: 'Phone',
+  /** Screen-reader suffix for links that open a new tab. */
+  newTabNotice: '(opens in new tab)',
+} as const;
+
 /** Footer links to the legal pages. */
 export const legalLinks = {
   navLabel: 'Legal',
