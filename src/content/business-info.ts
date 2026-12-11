@@ -11,7 +11,7 @@ export interface BusinessInfo {
 
 export const businessInfo: BusinessInfo = {
   email: 'info@bitandbyteideas.com',
-  responseTime: 'Within 24 hours',
+  responseTime: 'Within one business day',
   availability: 'Currently accepting clients',
   workingWith: 'Small & medium businesses',
   phoneDisplay: '(619) 431-1733',

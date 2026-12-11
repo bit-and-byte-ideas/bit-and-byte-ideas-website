@@ -2,7 +2,7 @@
   "name": "bit-and-byte-ideas-website",
   "private": true,
   "version": "0.0.0",
-  "license": "MIT",
+  "license": "UNLICENSED",
   "type": "module",
   "packageManager": "pnpm@11.6.0",
   "scripts": {
