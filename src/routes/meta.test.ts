@@ -1,7 +1,9 @@
 import { meta as aboutMeta } from './about';
+import { meta as accessibilityMeta } from './accessibility';
 import { meta as connectMeta } from './connect';
 import { meta as homeMeta } from './home';
 import { meta as notFoundMeta } from './not-found';
+import { meta as privacyMeta } from './privacy';
 
 interface Descriptor {
   title?: string;
@@ -13,6 +15,8 @@ const routes = [
   ['home', homeMeta],
   ['about', aboutMeta],
   ['connect', connectMeta],
+  ['privacy', privacyMeta],
+  ['accessibility', accessibilityMeta],
   ['not-found', notFoundMeta],
 ] as const;
 

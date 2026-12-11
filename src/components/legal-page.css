@@ -1,0 +1,320 @@
+/*
+ * Legal documents (/privacy, /accessibility) — a quiet "spec sheet" take on
+ * Engineered Dark: mono section numbers, a sticky index rail on wide screens,
+ * and a measure tuned for long reading. Same ambient hero family as /about.
+ */
+
+/* ── Header ────────────────────────────────────────────────── */
+
+.legal-hero {
+  position: relative;
+  padding: 168px 0 var(--space-7);
+  overflow: hidden;
+  border-bottom: 1px solid var(--border);
+}
+
+.legal-hero .atmosphere {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.legal-hero .atmosphere::before {
+  content: '';
+  position: absolute;
+  top: -40%;
+  right: -10%;
+  width: 45%;
+  aspect-ratio: 1;
+  background: var(--gradient);
+  filter: blur(120px);
+  opacity: 0.1;
+  border-radius: 50%;
+}
+
+.legal-hero-inner {
+  position: relative;
+}
+
+.legal-label {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+  letter-spacing: 0.08em;
+  text-transform: lowercase;
+  margin-bottom: var(--space-4);
+}
+
+.legal-label::before {
+  content: '// ';
+  color: var(--text-faint);
+}
+
+.legal-title {
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  margin-bottom: var(--space-4);
+}
+
+.legal-intro {
+  max-width: 62ch;
+  font-size: var(--text-lg);
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin-bottom: var(--space-5);
+}
+
+.legal-date {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  color: var(--text);
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.legal-date-label {
+  color: var(--text-muted);
+}
+
+/* ── Layout ────────────────────────────────────────────────── */
+
+.legal-layout {
+  display: grid;
+  gap: var(--space-6);
+  padding-top: var(--space-7);
+  padding-bottom: var(--space-8);
+}
+
+@media (min-width: 1024px) {
+  .legal-layout {
+    grid-template-columns: 240px minmax(0, 1fr);
+    column-gap: var(--space-8);
+    row-gap: var(--space-7);
+  }
+
+  .legal-index {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+  }
+
+  .legal-summary,
+  .legal-body {
+    grid-column: 2;
+  }
+}
+
+/* ── Index rail ────────────────────────────────────────────── */
+
+.legal-index {
+  align-self: start;
+}
+
+@media (min-width: 1024px) {
+  .legal-index {
+    position: sticky;
+    top: 104px;
+  }
+}
+
+.legal-index-title {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: var(--space-3);
+}
+
+.legal-index ol {
+  border-left: 1px solid var(--border);
+}
+
+.legal-index a {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-3);
+  min-height: 44px;
+  padding: 10px 0 10px var(--space-3);
+  margin-left: -1px;
+  border-left: 1px solid transparent;
+  font-size: var(--text-sm);
+  line-height: 1.5;
+  color: var(--text-muted);
+  transition:
+    color var(--duration-fast) var(--ease-out),
+    border-color var(--duration-fast) var(--ease-out);
+}
+
+.legal-index a:hover,
+.legal-index a:focus-visible {
+  color: var(--text);
+  border-left-color: var(--accent);
+}
+
+.legal-index-number {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--accent);
+}
+
+/* ── Body ──────────────────────────────────────────────────── */
+
+.legal-body {
+  max-width: 70ch;
+}
+
+.legal-summary {
+  max-width: 70ch;
+  padding: var(--space-5);
+  border: 1px solid var(--border-accent);
+  border-radius: var(--radius);
+  background: var(--accent-dim);
+}
+
+.legal-summary-title {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--accent);
+  letter-spacing: 0.08em;
+  text-transform: lowercase;
+  margin-bottom: var(--space-3);
+}
+
+.legal-summary li {
+  position: relative;
+  padding-left: var(--space-5);
+  line-height: 1.6;
+}
+
+.legal-summary li + li {
+  margin-top: var(--space-2);
+}
+
+.legal-summary li::before {
+  content: '✓';
+  position: absolute;
+  left: 0;
+  font-family: var(--font-mono);
+  color: var(--accent);
+}
+
+/* base.css gives every <section> large vertical padding; legal sections
+   sit in a running document instead. */
+.legal-section {
+  padding: 0;
+  scroll-margin-top: 104px;
+}
+
+.legal-section + .legal-section {
+  margin-top: var(--space-6);
+  padding-top: var(--space-6);
+  border-top: 1px solid var(--border);
+}
+
+.legal-section-title {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-3);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: var(--space-3);
+}
+
+.legal-section-number {
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  font-weight: 400;
+  color: var(--accent);
+}
+
+.legal-section p,
+.legal-section li {
+  color: var(--text-muted);
+  line-height: 1.75;
+}
+
+.legal-section p + p,
+.legal-section p + ul,
+.legal-section ul + p,
+.legal-section ul + ul {
+  margin-top: var(--space-3);
+}
+
+.legal-list {
+  padding-left: var(--space-4);
+}
+
+.legal-list li::marker {
+  color: var(--accent);
+}
+
+.legal-list li + li {
+  margin-top: var(--space-2);
+}
+
+/* Links in running text are underlined so they never rely on color alone. */
+.legal-section a {
+  color: var(--soft-green);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.legal-section a:hover {
+  color: var(--text);
+}
+
+.legal-links {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-4);
+}
+
+.legal-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.legal-contact {
+  display: grid;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+  padding: var(--space-4);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.legal-contact li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space-3);
+}
+
+.legal-contact-label {
+  min-width: 6ch;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.legal-contact a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}

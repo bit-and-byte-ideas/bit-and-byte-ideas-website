@@ -1,4 +1,5 @@
 import { Link } from 'react-router';
+import { legalLinks } from '../content/legal';
 import { site } from '../content/site';
 import './footer.css';
 
@@ -58,6 +59,15 @@ export function Footer() {
       <div className="footer-bottom">
         <div className="container footer-bottom-inner">
           <p className="footer-copy">&copy; {year} Bit &amp; Byte Ideas. All rights reserved.</p>
+          <nav className="footer-legal" aria-label={legalLinks.navLabel}>
+            <ul role="list">
+              {legalLinks.items.map((link) => (
+                <li key={link.href}>
+                  <Link to={link.href}>{link.label}</Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
           <a
             href={site.githubUrl}
             target="_blank"

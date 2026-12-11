@@ -10,6 +10,8 @@ const routes = [
   { path: '/', priority: '1.0' },
   { path: '/about', priority: '0.8' },
   { path: '/connect', priority: '0.6' },
+  { path: '/privacy', priority: '0.3' },
+  { path: '/accessibility', priority: '0.3' },
 ];
 
 const lastmod = new Date().toISOString().slice(0, 10);

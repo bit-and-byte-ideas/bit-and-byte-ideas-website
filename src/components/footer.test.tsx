@@ -1,5 +1,5 @@
 import { createRoutesStub } from 'react-router';
-import { render, screen } from '@testing-library/react';
+import { render, screen, within } from '@testing-library/react';
 import { Footer } from './footer';
 
 function renderFooter() {
@@ -32,6 +32,16 @@ describe('Footer', () => {
     renderFooter();
     expect(screen.getByRole('navigation', { name: 'Footer navigation' })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'Bit & Byte Ideas — back to top' })).toBeInTheDocument();
+  });
+
+  it('links to the privacy policy and accessibility statement', () => {
+    renderFooter();
+    const legal = screen.getByRole('navigation', { name: 'Legal' });
+    expect(within(legal).getByRole('link', { name: 'Privacy' })).toHaveAttribute('href', '/privacy');
+    expect(within(legal).getByRole('link', { name: 'Accessibility' })).toHaveAttribute(
+      'href',
+      '/accessibility',
+    );
   });
 
   it('places the GitHub link in the bottom bar beside the copyright', () => {
