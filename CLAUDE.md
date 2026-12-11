@@ -19,7 +19,7 @@ design decision.
 - `pnpm dev` — React Router dev server with HMR (http://localhost:5173).
 - `pnpm build` — type-check (`tsc -b`, gating), `react-router build`, sitemap generation,
   then inline scripts move into `/assets/inline/`; static output lands in `build/client/`
-  with prerendered HTML for `/`, `/about`, `/connect`, and `/404`.
+  with prerendered HTML for `/`, `/about`, `/connect`, `/privacy`, `/accessibility`, and `/404`.
 - `pnpm lint` — ESLint flat config (`eslint.config.js`) across the repo.
 - `pnpm typecheck` — `tsc -b` only (the type-check half of the build).
 - `pnpm test` — Vitest unit suite once; `pnpm test:watch` for watch mode.

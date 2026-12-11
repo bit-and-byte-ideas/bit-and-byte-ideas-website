@@ -11,7 +11,7 @@ const swaConfig = JSON.parse(
 ) as { globalHeaders: Record<string, string> };
 const productionCsp = swaConfig.globalHeaders['Content-Security-Policy'];
 
-const pages = ['/', '/about', '/connect', '/404'];
+const pages = ['/', '/about', '/connect', '/privacy', '/accessibility', '/404'];
 
 // Matches <script> tags that execute inline code: no src, and not a data
 // block such as JSON-LD.
