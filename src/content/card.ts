@@ -26,5 +26,5 @@ export const card = {
       description: 'Hosting, backups, and security patches — handled monthly.',
     },
   ] satisfies BuildStep[],
-  credentialLine: '18+ years building fintech, energy, and financial services platforms.',
+  credentialLine: '18+ years building software, including fintech, energy, and financial services platforms.',
 };
