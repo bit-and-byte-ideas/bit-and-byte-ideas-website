@@ -1,5 +1,5 @@
 import { businessInfo, mailtoHref, telHref } from '../content/business-info';
-import type { LegalBlock, LegalDocument } from '../content/legal';
+import { legalUi, type LegalBlock, type LegalDocument } from '../content/legal';
 import './legal-page.css';
 
 function Block({ block }: { block: LegalBlock }) {
@@ -22,7 +22,7 @@ function Block({ block }: { block: LegalBlock }) {
               <a href={link.href} target="_blank" rel="noopener noreferrer">
                 {link.label}
                 <span aria-hidden="true"> ↗</span>
-                <span className="sr-only"> (opens in new tab)</span>
+                <span className="sr-only"> {legalUi.newTabNotice}</span>
               </a>
             </li>
           ))}
@@ -32,11 +32,11 @@ function Block({ block }: { block: LegalBlock }) {
       return (
         <ul className="legal-contact" role="list">
           <li>
-            <span className="legal-contact-label">Email</span>
+            <span className="legal-contact-label">{legalUi.emailLabel}</span>
             <a href={mailtoHref}>{businessInfo.email}</a>
           </li>
           <li>
-            <span className="legal-contact-label">Phone</span>
+            <span className="legal-contact-label">{legalUi.phoneLabel}</span>
             <a href={telHref}>{businessInfo.phoneDisplay}</a>
           </li>
         </ul>
