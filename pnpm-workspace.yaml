@@ -8,8 +8,12 @@ allowBuilds:
 # fast-uri <3.1.9 has host-confusion/SSRF-adjacent parsing bugs (transitive via ajv, commitlint).
 # GHSA-g3hv-75wg-m249: minimatch <11.0.1 can be slowed to a DoS by crafted globs (transitive via
 # eslint, typescript-eslint). Both still ask for ^10, so remove this once they allow ^11.
+# GHSA-w3gc-668g-rf8f, GHSA-m6qr-m48x-3xhh, GHSA-ghv9-86vm-4v8m: cross-spawn <7.1.1 has Windows command/argument
+# injection (transitive via eslint; eslint's ^7.0.6 range already allows the fix).
+# GHSA-c859-jr93-m5j4, GHSA-hqmv-qgp3-jx75, GHSA-cf2h-pxjq-68xw: minimatch <11.0.8 escape/cache/compile bugs.
 # GHSA-2v37-7h3g-55p8: nanoid <3.3.18 can loop indefinitely with size 0 (transitive via postcss, vite).
 overrides:
   fast-uri: ^3.1.9
-  minimatch: ^11.0.3
+  minimatch: ^11.0.8
+  cross-spawn: ^7.1.1
   nanoid: ^3.3.18
