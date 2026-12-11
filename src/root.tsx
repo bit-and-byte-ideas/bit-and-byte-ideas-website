@@ -11,6 +11,7 @@ import {
 } from 'react-router';
 import { Nav } from './components/nav';
 import { Footer } from './components/footer';
+import { site } from './content/site';
 import '@fontsource-variable/bricolage-grotesque/index.css';
 import '@fontsource-variable/public-sans/index.css';
 import '@fontsource/ibm-plex-mono/400.css';
@@ -47,6 +48,12 @@ export function Layout({ children }: { children: ReactNode }) {
         {children}
         <ScrollRestoration />
         <Scripts />
+        {/* Cloudflare Web Analytics */}
+        <script
+          type="module"
+          src={site.analytics.cloudflareBeaconSrc}
+          data-cf-beacon={JSON.stringify({ token: site.analytics.cloudflareBeaconToken })}
+        />
       </body>
     </html>
   );
