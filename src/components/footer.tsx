@@ -9,7 +9,7 @@ export function Footer() {
     <footer>
       <div className="container footer-main">
         <div className="footer-brand">
-          <a href="#" className="footer-logo" aria-label="Bit and Byte Ideas — back to top">
+          <a href="#" className="footer-logo" aria-label="Bit &amp; Byte Ideas — back to top">
             <img
               src="/assets/bandb-mark.webp"
               alt=""

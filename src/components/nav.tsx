@@ -44,7 +44,7 @@ export function Nav() {
 
       <nav className={scrolled ? 'site-nav scrolled' : 'site-nav'}>
         <div className="container nav-inner">
-          <Link to="/" className="logo" aria-label="Bit and Byte Ideas home" onClick={closeMenu}>
+          <Link to="/" className="logo" aria-label="Bit &amp; Byte Ideas — home" onClick={closeMenu}>
             <img
               src="/assets/bandb-mark.webp"
               alt=""

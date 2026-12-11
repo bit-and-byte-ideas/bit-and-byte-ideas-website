@@ -291,7 +291,7 @@
   display: block;
   font-family: var(--font-mono);
   font-size: var(--text-lg);
-  color: var(--text-faint);
+  color: var(--text-muted);
   margin-bottom: var(--space-2);
 }
 

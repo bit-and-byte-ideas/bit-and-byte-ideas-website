@@ -31,7 +31,7 @@ describe('Footer', () => {
   it('renders footer navigation and the text-based brand wordmark', () => {
     renderFooter();
     expect(screen.getByRole('navigation', { name: 'Footer navigation' })).toBeInTheDocument();
-    expect(screen.getByRole('link', { name: 'Bit and Byte Ideas — back to top' })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Bit & Byte Ideas — back to top' })).toBeInTheDocument();
   });
 
   it('places the GitHub link in the bottom bar beside the copyright', () => {
