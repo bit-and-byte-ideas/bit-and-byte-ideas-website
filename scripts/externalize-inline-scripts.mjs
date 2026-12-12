@@ -2,10 +2,17 @@
 // into a same-origin file so the strict CSP (`script-src 'self'` in
 // public/staticwebapp.config.json) allows React Router's hydration bootstrap.
 //
-// Each tag keeps its position and its type/async/id attributes. Parser-inserted
+// Each tag keeps its position and its type/id attributes. Parser-inserted
 // external classic scripts run in document order and block parsing exactly like
 // the inline ones they replace, so React's streaming helpers keep their order.
 // Data blocks (JSON-LD) stay inline: CSP does not apply to them.
+//
+// `async` is dropped. React treats a <script> with both `async` and `src` as a
+// hoisted resource and skips it during hydration, so React Router's inline
+// `<script type="module" async>` entry would find no matching element and every
+// page would fail hydration (React error #418) and re-render on the client.
+// Without `async` the external module script is deferred, which is the default
+// for module scripts: it still never blocks parsing.
 //
 // Fails the build if any executable inline script is left behind.
 // `--check` only verifies (no rewrite): exits 1 if any page still has one.
@@ -34,6 +41,11 @@ function isExecutableInline(attributes) {
   if (names.has('src')) return false;
   const type = (names.get('type') ?? '').trim().toLowerCase();
   return EXECUTABLE_TYPES.has(type);
+}
+
+/** Attributes the external tag keeps: everything but `async` (see the header comment). */
+function externalAttributes(attributes) {
+  return attributes.filter(([name]) => name !== 'async');
 }
 
 function serializeAttributes(attributes) {
@@ -70,7 +82,7 @@ for (const page of checkOnly ? [] : pages) {
       written.add(name);
     }
     moved += 1;
-    return `<script${serializeAttributes(attributes)} src="${PUBLIC_PREFIX}${name}"></script>`;
+    return `<script${serializeAttributes(externalAttributes(attributes))} src="${PUBLIC_PREFIX}${name}"></script>`;
   });
   if (rewritten !== html) writeFileSync(page, rewritten);
 }
