@@ -45,5 +45,7 @@ website fast, accessible, clear for prospective clients, and aligned with the es
 The application does not include authentication, a backend API, or persisted user data.
 The Proton Calendar booking integration is an external link, not an embed. The contact form
 posts from the browser straight to HubSpot's form submission endpoint (`api.hsforms.com`);
-the site stores nothing. If those capabilities are
+the site stores nothing. Only production builds submit; other builds log the payload to the
+console. Static Web Apps' built-in sign-in providers are turned off in
+`public/staticwebapp.config.json`. If those capabilities are
 added, update this documentation in the same pull request as the code change.

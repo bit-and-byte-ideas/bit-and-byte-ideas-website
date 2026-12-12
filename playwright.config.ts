@@ -21,6 +21,10 @@ export default defineConfig({
     command: 'pnpm dev',
     url: 'http://localhost:5173',
     reuseExistingServer: !process.env['CI'],
+    // Lets the contact form call HubSpot in this dev server; e2e/contact-form.spec.ts
+    // intercepts every request, so nothing reaches HubSpot. A reused `pnpm dev` started
+    // without this variable previews submissions instead, and the form tests fail.
+    env: { VITE_HUBSPOT_SUBMISSIONS: 'on' },
     timeout: 120_000,
   },
 });

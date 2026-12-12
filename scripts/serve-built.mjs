@@ -1,8 +1,10 @@
 // Serves build/client/ the way Azure Static Web Apps does, so e2e tests run
 // against the real production behavior: every response carries the
 // globalHeaders from staticwebapp.config.json (including the CSP) and its
-// mimeTypes, folder paths resolve to index.html, exact-match route redirects apply, and
-// unknown paths get the responseOverrides 404 rewrite with a real 404 status.
+// mimeTypes, folder paths resolve to index.html, exact-match route redirects apply,
+// exact-match routes with only a statusCode (such as the blocked /.auth/login/* providers)
+// answer with that status, and unknown paths get the responseOverrides 404 rewrite with a
+// real 404 status.
 // Dependency-free on purpose. Usage: pnpm build && pnpm serve:built
 import { createServer } from 'node:http';
 import { existsSync, readFileSync, statSync } from 'node:fs';
@@ -25,6 +27,13 @@ const redirects = new Map(
   (config.routes ?? [])
     .filter((route) => route.redirect)
     .map((route) => [route.route, { location: route.redirect, status: route.statusCode ?? 302 }]),
+);
+
+// Routes that only set a status, e.g. { "route": "/.auth/login/github", "statusCode": 404 }.
+const statusRoutes = new Map(
+  (config.routes ?? [])
+    .filter((route) => !route.redirect && !route.rewrite && route.statusCode)
+    .map((route) => [route.route, route.statusCode]),
 );
 
 const MIME_TYPES = {
@@ -88,7 +97,8 @@ const server = createServer((req, res) => {
     return;
   }
 
-  const file = resolveFile(pathname);
+  const forcedStatus = statusRoutes.get(pathname);
+  const file = forcedStatus ? null : resolveFile(pathname);
   if (file) {
     const extension = extname(file);
     const type = configMimeTypes[extension] ?? MIME_TYPES[extension] ?? 'application/octet-stream';
@@ -100,7 +110,7 @@ const server = createServer((req, res) => {
   if (fallback) {
     send(
       res,
-      notFound.statusCode ?? 404,
+      forcedStatus ?? notFound.statusCode ?? 404,
       { 'Content-Type': MIME_TYPES['.html'] },
       readFileSync(fallback),
       method,

@@ -12,6 +12,11 @@ on:
         required: true
         type: string
 
+# Least privilege: no job here writes to the repository. Deploys authenticate to Azure with
+# their own token, so a compromised dependency installed during a run cannot push code.
+permissions:
+  contents: read
+
 concurrency:
   group: deploy-app-prod-${{ github.ref }}
   cancel-in-progress: true

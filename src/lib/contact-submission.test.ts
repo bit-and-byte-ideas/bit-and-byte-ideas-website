@@ -3,7 +3,10 @@ import { site } from '../content/site';
 import {
   buildHubSpotSubmission,
   emptyContactValues,
+  hubSpotSubmissionsEnabled,
   hubSpotSubmitUrl,
+  previewSubmission,
+  submitContact,
   submitToHubSpot,
   validateContact,
   type ContactValues,
@@ -107,5 +110,24 @@ describe('submitToHubSpot', () => {
   it('reports failure instead of throwing when the network fails', async () => {
     const fetchMock = vi.fn().mockRejectedValue(new TypeError('Failed to fetch'));
     await expect(submitToHubSpot(submission, fetchMock)).resolves.toBe(false);
+  });
+});
+
+describe('submitContact outside production', () => {
+  const submission = buildHubSpotSubmission(valid, { uri: 'https://example.test/', name: 'Test' });
+
+  afterEach(() => vi.restoreAllMocks());
+
+  it('is off in test and other non-production builds', () => {
+    expect(hubSpotSubmissionsEnabled).toBe(false);
+    expect(submitContact).toBe(previewSubmission);
+  });
+
+  it('logs the submission and reports success without calling the network', async () => {
+    const fetchSpy = vi.spyOn(globalThis, 'fetch');
+    const info = vi.spyOn(console, 'info').mockImplementation(() => {});
+    await expect(submitContact(submission)).resolves.toBe(true);
+    expect(fetchSpy).not.toHaveBeenCalled();
+    expect(info).toHaveBeenCalledWith(expect.stringContaining('Not sent'), submission);
   });
 });

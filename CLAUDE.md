@@ -76,7 +76,10 @@ enums/namespaces are rejected — prefer plain unions/objects.
 server and against the production build. Production deploys are release-driven
 (`deploy-app-prod.yaml`) and upload the static build to Azure Static Web Apps with the deployment token. The prod workflow
 builds with `VITE_SITE_ENV=production`, which is the only thing that turns on the Cloudflare Web
-Analytics beacon (`src/components/analytics-beacon.tsx`); dev, CI and local builds omit it. The CSP
+Analytics beacon (`src/components/analytics-beacon.tsx`) and real HubSpot contact-form submissions
+(`hubSpotSubmissionsEnabled` in `src/lib/contact-submission.ts`); dev, CI and local builds omit the
+beacon and only log submissions to the console. The Playwright dev server sets
+`VITE_HUBSPOT_SUBMISSIONS=on` and mocks HubSpot. Workflows run with a read-only `GITHUB_TOKEN`. The CSP
 in `public/staticwebapp.config.json` allows the beacon's two Cloudflare origins. This repo
 contains no infrastructure code: hosting, DNS and custom domains are managed in
 `bit-and-byte-ideas/platform-foundation` (`stacks/azure/customers/bit-and-byte-ideas`).
