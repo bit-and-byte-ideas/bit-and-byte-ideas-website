@@ -36,4 +36,12 @@ export const workItems: WorkItem[] = [
     urlLabel: 'lariosincometax.com',
     note: 'The owner launched this site on Wix before we started working together. We maintain it on that platform, so its design comes from a Wix template rather than a custom build of ours.',
   },
+  {
+    client: 'PixlHungry',
+    location: 'Variety streamer & content creator',
+    summary:
+      'A branded link hub with a live/offline status badge, a short bio, and links out to Twitch, YouTube, Ko-fi, and Bluesky.',
+    url: 'https://www.pixlhungry.com',
+    urlLabel: 'pixlhungry.com',
+  },
 ];
