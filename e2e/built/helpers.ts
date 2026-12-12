@@ -16,6 +16,20 @@ export async function trackCspViolations(page: Page): Promise<string[]> {
   return consoleViolations;
 }
 
+/**
+ * Collects uncaught page errors and console errors. A hydration mismatch is
+ * one of these (React error #418): React recovers by re-rendering the page on
+ * the client, so nothing else in a test notices it.
+ */
+export function trackPageErrors(page: Page): string[] {
+  const errors: string[] = [];
+  page.on('pageerror', (error) => errors.push(`pageerror: ${error.message}`));
+  page.on('console', (message) => {
+    if (message.type() === 'error') errors.push(`console: ${message.text()}`);
+  });
+  return errors;
+}
+
 export async function recordedCspViolations(page: Page): Promise<string[]> {
   return page.evaluate(() => (window as unknown as { __cspViolations: string[] }).__cspViolations);
 }

@@ -1,6 +1,11 @@
 import { readFileSync } from 'node:fs';
 import { test, expect } from '@playwright/test';
-import { expectHydrated, recordedCspViolations, trackCspViolations } from './helpers';
+import {
+  expectHydrated,
+  recordedCspViolations,
+  trackCspViolations,
+  trackPageErrors,
+} from './helpers';
 
 // Runs against the production build served with the real Static Web Apps
 // headers (scripts/serve-built.mjs). A strict `script-src 'self'` CSP must
@@ -47,6 +52,15 @@ test.describe('Production build under the production CSP', () => {
       await expectHydrated(page);
       expect(await recordedCspViolations(page)).toEqual([]);
       expect(consoleViolations).toEqual([]);
+    });
+
+    test(`${path} hydrates without errors`, async ({ page }) => {
+      const errors = trackPageErrors(page);
+      await page.goto(path);
+      await expectHydrated(page);
+      // React reports a hydration mismatch after the first render commits.
+      await page.waitForLoadState('networkidle');
+      expect(errors).toEqual([]);
     });
   }
 
