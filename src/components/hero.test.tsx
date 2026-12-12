@@ -16,6 +16,13 @@ describe('Hero', () => {
     expect(primary).toHaveAttribute('rel', 'noopener noreferrer');
   });
 
+  it('draws the decorative bulb as inline SVG so it can never become the LCP element', () => {
+    const { container } = render(<Hero />);
+    // An image element here would be the largest one on screen and win LCP.
+    expect(container.querySelector('img')).toBeNull();
+    expect(container.querySelector('[aria-hidden="true"] > svg')).not.toBeNull();
+  });
+
   it('renders the secondary CTA anchored to services', () => {
     render(<Hero />);
     expect(screen.getByRole('link', { name: 'Explore Services' })).toHaveAttribute('href', '#services');

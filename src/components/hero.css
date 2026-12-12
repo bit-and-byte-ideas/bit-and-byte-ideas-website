@@ -66,6 +66,32 @@
   user-select: none;
 }
 
+/* Bulb mark colors come from the brand tokens (no raw hex). Set via CSS
+   because the CSP forbids inline style attributes. */
+.hero-bulb-stop-start {
+  stop-color: var(--soft-green);
+}
+
+.hero-bulb-stop-end {
+  stop-color: var(--blue);
+}
+
+.hero-bulb-glass {
+  fill: url(#hero-bulb-gradient);
+}
+
+.hero-bulb-bit {
+  fill: var(--blue);
+}
+
+.hero-bulb-bit-alt {
+  fill: var(--accent);
+}
+
+.hero-bulb-base {
+  fill: var(--surface-2);
+}
+
 /* ── Content ───────────────────────────────────────────────── */
 
 .hero-content {

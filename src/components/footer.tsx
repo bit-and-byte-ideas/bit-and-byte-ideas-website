@@ -2,6 +2,7 @@ import { Link } from 'react-router';
 import { businessInfo, smsHref, telHref } from '../content/business-info';
 import { legalLinks } from '../content/legal';
 import { site } from '../content/site';
+import bandbMark from '../assets/bandb-mark.webp';
 import './footer.css';
 
 export function Footer() {
@@ -13,7 +14,7 @@ export function Footer() {
         <div className="footer-brand">
           <a href="#" className="footer-logo" aria-label="Bit &amp; Byte Ideas — back to top">
             <img
-              src="/assets/bandb-mark.webp"
+              src={bandbMark}
               alt=""
               className="footer-logo-icon"
               aria-hidden="true"

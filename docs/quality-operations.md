@@ -80,18 +80,30 @@ Both build with pnpm and upload the static `build/client/` directory
   Router upgrade changes its output, fix the script. `style-src` is `'self'` only: the app
   has zero inline `style` attributes or `<style>` blocks (verified against the
   prerendered output).
-- Caching: Vite-hashed bundles and fonts (`/assets/*.{js,css,woff2,woff}`) are served
-  `Cache-Control: public, max-age=31536000, immutable` via a `routes` entry in
-  `staticwebapp.config.json`. Unhashed files in `public/assets/` are images/vCards only,
-  so they keep the SWA default (revalidate) and never go stale. Do not add JS/CSS/fonts
-  under `public/assets/` — they would inherit the immutable header without a content hash.
+- Caching: Vite-hashed bundles, fonts and images (`/assets/*.{js,css,woff2,woff,webp}`)
+  are served `Cache-Control: public, max-age=31536000, immutable` via a `routes` entry in
+  `staticwebapp.config.json`. Site images go in `src/assets/` and are imported (for example
+  `import bandbMark from '../assets/bandb-mark.webp'`) so Vite content-hashes them. The
+  unhashed files left in `public/assets/` (the schema.org logo PNG and the vCard) keep the
+  SWA default (revalidate) and never go stale. Do not put JS, CSS, fonts or WebP under
+  `public/assets/`: they would inherit the immutable header without a content hash. The
+  favicon is unhashed and cached for one day.
+- The hero's decorative bulb is inline SVG, not an image file. An image would become the
+  page's Largest Contentful Paint element (the old 600×900 WebP was mostly transparent
+  padding and outranked the headline), and LCP would then measure a 5%-opacity ornament.
+  Inline SVG is never an LCP candidate. The headline is not one either while it fades in
+  from `opacity: 0`, so the home page's LCP element is the nav logo, which carries
+  `fetchpriority="high"`.
 - Response headers: `globalHeaders` in `staticwebapp.config.json` declares HSTS for one year
   because Azure's default (126 days) is below the HSTS preload minimum. `includeSubDomains`
   covers every subdomain of `bitandbyteideas.com` and browsers remember it for the full
   `max-age`, so any new subdomain must serve HTTPS. `Cross-Origin-Opener-Policy: same-origin`
-  isolates the page from windows it opens. COEP, CORP, NEL, and `Reporting-Endpoints` are
-  intentionally unset: the CSP already blocks cross-origin resources, nothing here is
-  private, and there is no endpoint to receive reports.
+  isolates the page from windows it opens. `Cross-Origin-Resource-Policy: same-origin`
+  stops other sites embedding the site's responses. The one exception is
+  `/assets/bit_byte_ideas_full_logo.png`: it is the schema.org logo, so its route sets
+  `cross-origin` to keep it embeddable. COEP, NEL, and `Reporting-Endpoints` are
+  intentionally unset: the site needs no cross-origin isolation, and there is no endpoint
+  to receive reports yet.
 - JSON-LD is injected via `dangerouslySetInnerHTML`; `src/content/seo.ts`'s
   `toJsonLdScript()` escapes `<` before serialization so a schema value containing
   `</script>` cannot break out of the script element. Current schema content is fully
