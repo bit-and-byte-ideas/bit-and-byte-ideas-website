@@ -17,8 +17,9 @@ design decision.
 ## Commands
 
 - `pnpm dev` — React Router dev server with HMR (http://localhost:5173).
-- `pnpm build` — type-check (`tsc -b`, gating), `react-router build`, sitemap generation,
-  then inline scripts move into `/assets/inline/`; static output lands in `build/client/`
+- `pnpm build` — type-check (`tsc -b`, gating), `react-router build`, sitemap and
+  `/.well-known/security.txt` generation (its RFC 9116 `Expires` is build date + 364 days, so
+  each release refreshes it), then inline scripts move into `/assets/inline/`; static output lands in `build/client/`
   with prerendered HTML for `/`, `/about`, `/connect`, `/privacy`, `/accessibility`, and `/404`.
 - `pnpm lint` — ESLint flat config (`eslint.config.js`) across the repo.
 - `pnpm typecheck` — `tsc -b` only (the type-check half of the build).
@@ -79,7 +80,8 @@ builds with `VITE_SITE_ENV=production`, which is the only thing that turns on th
 Analytics beacon (`src/components/analytics-beacon.tsx`) and real HubSpot contact-form submissions
 (`hubSpotSubmissionsEnabled` in `src/lib/contact-submission.ts`); dev, CI and local builds omit the
 beacon and only log submissions to the console. The Playwright dev server sets
-`VITE_HUBSPOT_SUBMISSIONS=on` and mocks HubSpot. Workflows run with a read-only `GITHUB_TOKEN`. The CSP
+`VITE_HUBSPOT_SUBMISSIONS=on` and mocks HubSpot. Workflows run with a read-only `GITHUB_TOKEN`.
+Dependabot (`.github/dependabot.yml`) opens weekly update PRs for npm and GitHub Actions. The CSP
 in `public/staticwebapp.config.json` allows the beacon's two Cloudflare origins. This repo
 contains no infrastructure code: hosting, DNS and custom domains are managed in
 `bit-and-byte-ideas/platform-foundation` (`stacks/azure/customers/bit-and-byte-ideas`).
