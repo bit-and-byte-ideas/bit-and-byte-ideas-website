@@ -20,32 +20,6 @@
   },
   "nodes": [
     {
-      "id": "src_content_about_clientfit",
-      "label": "ClientFit",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "react-router",
-      "file_type": "code",
-      "norm_label": "clientfit",
-      "source_file": "src/content/about.ts",
-      "source_location": "L7"
-    },
-    {
-      "id": "src_content_about_techgroup",
-      "label": "TechGroup",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "react-router",
-      "file_type": "code",
-      "norm_label": "techgroup",
-      "source_file": "src/content/about.ts",
-      "source_location": "L1"
-    },
-    {
       "id": "src_content_trust_trustitem",
       "label": "TrustItem",
       "_callable": true,
@@ -56,19 +30,6 @@
       "file_type": "code",
       "norm_label": "trustitem",
       "source_file": "src/content/trust.ts",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_content_work_workitem",
-      "label": "WorkItem",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "react-router",
-      "file_type": "code",
-      "norm_label": "workitem",
-      "source_file": "src/content/work.ts",
       "source_location": "L1"
     },
     {
@@ -135,6 +96,45 @@
       "norm_label": "descriptor",
       "source_file": "src/routes/meta.test.ts",
       "source_location": "L8"
+    },
+    {
+      "id": "src_content_about_clientfit",
+      "label": "ClientFit",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 25,
+      "community_name": "about.tsx",
+      "file_type": "code",
+      "norm_label": "clientfit",
+      "source_file": "src/content/about.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "src_content_about_techgroup",
+      "label": "TechGroup",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 25,
+      "community_name": "about.tsx",
+      "file_type": "code",
+      "norm_label": "techgroup",
+      "source_file": "src/content/about.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_content_work_workitem",
+      "label": "WorkItem",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 25,
+      "community_name": "about.tsx",
+      "file_type": "code",
+      "norm_label": "workitem",
+      "source_file": "src/content/work.ts",
+      "source_location": "L1"
     },
     {
       "id": "src_content_services_service",
@@ -358,18 +358,6 @@
       "source_location": "L26"
     },
     {
-      "id": "src_components_analytics_beacon_analyticsbeacon",
-      "label": "AnalyticsBeacon()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "react-router",
-      "file_type": "code",
-      "norm_label": "analyticsbeacon()",
-      "source_file": "src/components/analytics-beacon.tsx",
-      "source_location": "L9"
-    },
-    {
       "id": "src_components_footer_footer",
       "label": "Footer()",
       "_callable": true,
@@ -392,18 +380,6 @@
       "norm_label": "renderfooter()",
       "source_file": "src/components/footer.test.tsx",
       "source_location": "L6"
-    },
-    {
-      "id": "src_components_hero_hero",
-      "label": "Hero()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "react-router",
-      "file_type": "code",
-      "norm_label": "hero()",
-      "source_file": "src/components/hero.tsx",
-      "source_location": "L4"
     },
     {
       "id": "src_components_nav_nav",
@@ -454,18 +430,6 @@
       "source_location": "L69"
     },
     {
-      "id": "src_root_layout",
-      "label": "Layout()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "react-router",
-      "file_type": "code",
-      "norm_label": "layout()",
-      "source_file": "src/root.tsx",
-      "source_location": "L35"
-    },
-    {
       "id": "src_root_links",
       "label": "links()",
       "_callable": true,
@@ -476,30 +440,6 @@
       "norm_label": "links()",
       "source_file": "src/root.tsx",
       "source_location": "L26"
-    },
-    {
-      "id": "src_routes_about_about",
-      "label": "About()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "react-router",
-      "file_type": "code",
-      "norm_label": "about()",
-      "source_file": "src/routes/about.tsx",
-      "source_location": "L25"
-    },
-    {
-      "id": "src_routes_about_splittechitem",
-      "label": "splitTechItem()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "react-router",
-      "file_type": "code",
-      "norm_label": "splittechitem()",
-      "source_file": "src/routes/about.tsx",
-      "source_location": "L11"
     },
     {
       "id": "scripts_block_no_verify_test_blocked",
@@ -658,18 +598,6 @@
       "source_location": "L16"
     },
     {
-      "id": "src_routes_accessibility_meta",
-      "label": "meta()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 2,
-      "community_name": "seo.ts",
-      "file_type": "code",
-      "norm_label": "meta()",
-      "source_file": "src/routes/accessibility.tsx",
-      "source_location": "L6"
-    },
-    {
       "id": "src_routes_connect_meta",
       "label": "meta()",
       "_callable": true,
@@ -740,6 +668,42 @@
       "norm_label": "notfound()",
       "source_file": "src/routes/not-found.tsx",
       "source_location": "L14"
+    },
+    {
+      "id": "src_routes_privacy_meta",
+      "label": "meta()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 2,
+      "community_name": "seo.ts",
+      "file_type": "code",
+      "norm_label": "meta()",
+      "source_file": "src/routes/privacy.tsx",
+      "source_location": "L6"
+    },
+    {
+      "id": "src_routes_about_about",
+      "label": "About()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 25,
+      "community_name": "about.tsx",
+      "file_type": "code",
+      "norm_label": "about()",
+      "source_file": "src/routes/about.tsx",
+      "source_location": "L25"
+    },
+    {
+      "id": "src_routes_about_splittechitem",
+      "label": "splitTechItem()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 25,
+      "community_name": "about.tsx",
+      "file_type": "code",
+      "norm_label": "splittechitem()",
+      "source_file": "src/routes/about.tsx",
+      "source_location": "L11"
     },
     {
       "id": "scripts_externalize_inline_scripts_externalattributes",
@@ -994,6 +958,30 @@
       "source_location": "L32"
     },
     {
+      "id": "src_components_analytics_beacon_analyticsbeacon",
+      "label": "AnalyticsBeacon()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "connect.tsx",
+      "file_type": "code",
+      "norm_label": "analyticsbeacon()",
+      "source_file": "src/components/analytics-beacon.tsx",
+      "source_location": "L9"
+    },
+    {
+      "id": "src_components_hero_hero",
+      "label": "Hero()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "connect.tsx",
+      "file_type": "code",
+      "norm_label": "hero()",
+      "source_file": "src/components/hero.tsx",
+      "source_location": "L4"
+    },
+    {
       "id": "src_components_legal_page_block",
       "label": "Block()",
       "_callable": true,
@@ -1030,6 +1018,18 @@
       "source_location": "L12"
     },
     {
+      "id": "src_root_layout",
+      "label": "Layout()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "connect.tsx",
+      "file_type": "code",
+      "norm_label": "layout()",
+      "source_file": "src/root.tsx",
+      "source_location": "L35"
+    },
+    {
       "id": "src_routes_accessibility_accessibility",
       "label": "Accessibility()",
       "_callable": true,
@@ -1040,6 +1040,18 @@
       "norm_label": "accessibility()",
       "source_file": "src/routes/accessibility.tsx",
       "source_location": "L10"
+    },
+    {
+      "id": "src_routes_accessibility_meta",
+      "label": "meta()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "connect.tsx",
+      "file_type": "code",
+      "norm_label": "meta()",
+      "source_file": "src/routes/accessibility.tsx",
+      "source_location": "L6"
     },
     {
       "id": "src_routes_connect_connect",
@@ -1100,18 +1112,6 @@
       "norm_label": "savecontacticon()",
       "source_file": "src/routes/connect.tsx",
       "source_location": "L67"
-    },
-    {
-      "id": "src_routes_privacy_meta",
-      "label": "meta()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 5,
-      "community_name": "connect.tsx",
-      "file_type": "code",
-      "norm_label": "meta()",
-      "source_file": "src/routes/privacy.tsx",
-      "source_location": "L6"
     },
     {
       "id": "src_routes_privacy_privacy",
@@ -1186,50 +1186,6 @@
       "source_location": "L13"
     },
     {
-      "id": "src_components_analytics_beacon",
-      "label": "analytics-beacon.tsx",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "react-router",
-      "file_type": "code",
-      "norm_label": "analytics-beacon.tsx",
-      "source_file": "src/components/analytics-beacon.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_components_analytics_beacon_test",
-      "label": "analytics-beacon.test.tsx",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "react-router",
-      "file_type": "code",
-      "norm_label": "analytics-beacon.test.tsx",
-      "source_file": "src/components/analytics-beacon.test.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_components_hero",
-      "label": "hero.tsx",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "react-router",
-      "file_type": "code",
-      "norm_label": "hero.tsx",
-      "source_file": "src/components/hero.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_components_hero_test",
-      "label": "hero.test.tsx",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "react-router",
-      "file_type": "code",
-      "norm_label": "hero.test.tsx",
-      "source_file": "src/components/hero.test.tsx",
-      "source_location": "L1"
-    },
-    {
       "id": "src_components_nav",
       "label": "nav.tsx",
       "_origin": "ast",
@@ -1260,61 +1216,6 @@
       "file_type": "code",
       "norm_label": "trust-strip.tsx",
       "source_file": "src/components/trust-strip.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_content_about",
-      "label": "about.ts",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "react-router",
-      "file_type": "code",
-      "norm_label": "about.ts",
-      "source_file": "src/content/about.ts",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_content_about_about",
-      "label": "about",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "react-router",
-      "file_type": "code",
-      "norm_label": "about",
-      "source_file": "src/content/about.ts",
-      "source_location": "L16"
-    },
-    {
-      "id": "src_content_about_techintro",
-      "label": "techIntro",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "react-router",
-      "file_type": "code",
-      "norm_label": "techintro",
-      "source_file": "src/content/about.ts",
-      "source_location": "L13"
-    },
-    {
-      "id": "src_content_site",
-      "label": "site.ts",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "react-router",
-      "file_type": "code",
-      "norm_label": "site.ts",
-      "source_file": "src/content/site.ts",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_content_site_site",
-      "label": "site",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "react-router",
-      "file_type": "code",
-      "norm_label": "site",
-      "source_file": "src/content/site.ts",
       "source_location": "L1"
     },
     {
@@ -1351,39 +1252,6 @@
       "source_location": "L9"
     },
     {
-      "id": "src_content_work",
-      "label": "work.ts",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "react-router",
-      "file_type": "code",
-      "norm_label": "work.ts",
-      "source_file": "src/content/work.ts",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_content_work_workitems",
-      "label": "workItems",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "react-router",
-      "file_type": "code",
-      "norm_label": "workitems",
-      "source_file": "src/content/work.ts",
-      "source_location": "L21"
-    },
-    {
-      "id": "src_content_work_worksection",
-      "label": "workSection",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "react-router",
-      "file_type": "code",
-      "norm_label": "worksection",
-      "source_file": "src/content/work.ts",
-      "source_location": "L13"
-    },
-    {
       "id": "src_root",
       "label": "root.tsx",
       "_origin": "ast",
@@ -1392,28 +1260,6 @@
       "file_type": "code",
       "norm_label": "root.tsx",
       "source_file": "src/root.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_routes_about",
-      "label": "about.tsx",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "react-router",
-      "file_type": "code",
-      "norm_label": "about.tsx",
-      "source_file": "src/routes/about.tsx",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_routes_about_test",
-      "label": "about.test.tsx",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "react-router",
-      "file_type": "code",
-      "norm_label": "about.test.tsx",
-      "source_file": "src/routes/about.test.tsx",
       "source_location": "L1"
     },
     {
@@ -1470,17 +1316,6 @@
       "norm_label": "react-router",
       "source_file": "package.json",
       "source_location": "L29"
-    },
-    {
-      "id": "ref_testing_library_react",
-      "label": "@testing-library/react",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "react-router",
-      "file_type": "concept",
-      "norm_label": "@testing-library/react",
-      "source_file": "package.json",
-      "source_location": "L40"
     },
     {
       "id": "ref_testing_library_user_event",
@@ -2949,6 +2784,94 @@
       "source_location": "L39"
     },
     {
+      "id": "src_content_about",
+      "label": "about.ts",
+      "_origin": "ast",
+      "community": 25,
+      "community_name": "about.tsx",
+      "file_type": "code",
+      "norm_label": "about.ts",
+      "source_file": "src/content/about.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_content_about_about",
+      "label": "about",
+      "_origin": "ast",
+      "community": 25,
+      "community_name": "about.tsx",
+      "file_type": "code",
+      "norm_label": "about",
+      "source_file": "src/content/about.ts",
+      "source_location": "L16"
+    },
+    {
+      "id": "src_content_about_techintro",
+      "label": "techIntro",
+      "_origin": "ast",
+      "community": 25,
+      "community_name": "about.tsx",
+      "file_type": "code",
+      "norm_label": "techintro",
+      "source_file": "src/content/about.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "src_content_work",
+      "label": "work.ts",
+      "_origin": "ast",
+      "community": 25,
+      "community_name": "about.tsx",
+      "file_type": "code",
+      "norm_label": "work.ts",
+      "source_file": "src/content/work.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_content_work_workitems",
+      "label": "workItems",
+      "_origin": "ast",
+      "community": 25,
+      "community_name": "about.tsx",
+      "file_type": "code",
+      "norm_label": "workitems",
+      "source_file": "src/content/work.ts",
+      "source_location": "L21"
+    },
+    {
+      "id": "src_content_work_worksection",
+      "label": "workSection",
+      "_origin": "ast",
+      "community": 25,
+      "community_name": "about.tsx",
+      "file_type": "code",
+      "norm_label": "worksection",
+      "source_file": "src/content/work.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "src_routes_about",
+      "label": "about.tsx",
+      "_origin": "ast",
+      "community": 25,
+      "community_name": "about.tsx",
+      "file_type": "code",
+      "norm_label": "about.tsx",
+      "source_file": "src/routes/about.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_routes_about_test",
+      "label": "about.test.tsx",
+      "_origin": "ast",
+      "community": 25,
+      "community_name": "about.tsx",
+      "file_type": "code",
+      "norm_label": "about.test.tsx",
+      "source_file": "src/routes/about.test.tsx",
+      "source_location": "L1"
+    },
+    {
       "id": "scripts_add_noindex_header",
       "label": "add-noindex-header.mjs",
       "_origin": "ast",
@@ -3057,6 +2980,50 @@
       "norm_label": "written",
       "source_file": "scripts/externalize-inline-scripts.mjs",
       "source_location": "L68"
+    },
+    {
+      "id": "scripts_generate_security_txt",
+      "label": "generate-security-txt.mjs",
+      "_origin": "ast",
+      "community": 253,
+      "community_name": "externalize-inline-scripts.mjs",
+      "file_type": "code",
+      "norm_label": "generate-security-txt.mjs",
+      "source_file": "scripts/generate-security-txt.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "scripts_generate_security_txt_expires",
+      "label": "expires",
+      "_origin": "ast",
+      "community": 253,
+      "community_name": "externalize-inline-scripts.mjs",
+      "file_type": "code",
+      "norm_label": "expires",
+      "source_file": "scripts/generate-security-txt.mjs",
+      "source_location": "L18"
+    },
+    {
+      "id": "scripts_generate_security_txt_out",
+      "label": "OUT",
+      "_origin": "ast",
+      "community": 253,
+      "community_name": "externalize-inline-scripts.mjs",
+      "file_type": "code",
+      "norm_label": "out",
+      "source_file": "scripts/generate-security-txt.mjs",
+      "source_location": "L16"
+    },
+    {
+      "id": "scripts_generate_security_txt_out_dir",
+      "label": "OUT_DIR",
+      "_origin": "ast",
+      "community": 253,
+      "community_name": "externalize-inline-scripts.mjs",
+      "file_type": "code",
+      "norm_label": "out_dir",
+      "source_file": "scripts/generate-security-txt.mjs",
+      "source_location": "L15"
     },
     {
       "id": "scripts_generate_sitemap",
@@ -3200,6 +3167,17 @@
       "norm_label": "statusroutes",
       "source_file": "scripts/serve-built.mjs",
       "source_location": "L33"
+    },
+    {
+      "id": "docref_rfc_9116",
+      "label": "RFC-9116",
+      "_origin": "ast",
+      "community": 253,
+      "community_name": "externalize-inline-scripts.mjs",
+      "file_type": "concept",
+      "norm_label": "rfc-9116",
+      "source_file": "scripts/generate-security-txt.mjs",
+      "source_location": "L1"
     },
     {
       "id": "docs_services_strategy",
@@ -3786,6 +3764,28 @@
       "source_location": "L46"
     },
     {
+      "id": "src_components_analytics_beacon",
+      "label": "analytics-beacon.tsx",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "connect.tsx",
+      "file_type": "code",
+      "norm_label": "analytics-beacon.tsx",
+      "source_file": "src/components/analytics-beacon.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_analytics_beacon_test",
+      "label": "analytics-beacon.test.tsx",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "connect.tsx",
+      "file_type": "code",
+      "norm_label": "analytics-beacon.test.tsx",
+      "source_file": "src/components/analytics-beacon.test.tsx",
+      "source_location": "L1"
+    },
+    {
       "id": "src_components_contact",
       "label": "contact.tsx",
       "_origin": "ast",
@@ -3816,6 +3816,28 @@
       "file_type": "code",
       "norm_label": "footer.test.tsx",
       "source_file": "src/components/footer.test.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_hero",
+      "label": "hero.tsx",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "connect.tsx",
+      "file_type": "code",
+      "norm_label": "hero.tsx",
+      "source_file": "src/components/hero.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_hero_test",
+      "label": "hero.test.tsx",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "connect.tsx",
+      "file_type": "code",
+      "norm_label": "hero.test.tsx",
+      "source_file": "src/components/hero.test.tsx",
       "source_location": "L1"
     },
     {
@@ -4006,6 +4028,28 @@
       "source_location": "L66"
     },
     {
+      "id": "src_content_site",
+      "label": "site.ts",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "connect.tsx",
+      "file_type": "code",
+      "norm_label": "site.ts",
+      "source_file": "src/content/site.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_content_site_site",
+      "label": "site",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "connect.tsx",
+      "file_type": "code",
+      "norm_label": "site",
+      "source_file": "src/content/site.ts",
+      "source_location": "L1"
+    },
+    {
       "id": "src_routes_accessibility",
       "label": "accessibility.tsx",
       "_origin": "ast",
@@ -4037,6 +4081,17 @@
       "norm_label": "privacy.tsx",
       "source_file": "src/routes/privacy.tsx",
       "source_location": "L1"
+    },
+    {
+      "id": "ref_testing_library_react",
+      "label": "@testing-library/react",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "connect.tsx",
+      "file_type": "concept",
+      "norm_label": "@testing-library/react",
+      "source_file": "package.json",
+      "source_location": "L40"
     },
     {
       "id": "docs_architecture_application_entry_point",
@@ -4545,6 +4600,28 @@
       "source_location": "L26"
     },
     {
+      "id": "bit_and_byte_ideas_website_readme_codeblock_4",
+      "label": "code:bash (pnpm test      # Vitest unit suite)",
+      "_origin": "ast",
+      "community": 70,
+      "community_name": "Bit and Byte Ideas Website",
+      "file_type": "document",
+      "norm_label": "code:bash (pnpm test      # vitest unit suite)",
+      "source_file": "README.md",
+      "source_location": "L44"
+    },
+    {
+      "id": "bit_and_byte_ideas_website_readme_codeblock_5",
+      "label": "code:bash (pnpm test hero.test.tsx)",
+      "_origin": "ast",
+      "community": 70,
+      "community_name": "Bit and Byte Ideas Website",
+      "file_type": "document",
+      "norm_label": "code:bash (pnpm test hero.test.tsx)",
+      "source_file": "README.md",
+      "source_location": "L51"
+    },
+    {
       "id": "bit_and_byte_ideas_website_readme_codeblock_6",
       "label": "code:bash (pnpm lint)",
       "_origin": "ast",
@@ -4598,6 +4675,17 @@
       "norm_label": "setup",
       "source_file": "README.md",
       "source_location": "L17"
+    },
+    {
+      "id": "bit_and_byte_ideas_website_readme_tests",
+      "label": "Tests",
+      "_origin": "ast",
+      "community": 70,
+      "community_name": "Bit and Byte Ideas Website",
+      "file_type": "document",
+      "norm_label": "tests",
+      "source_file": "README.md",
+      "source_location": "L42"
     },
     {
       "id": "docs_index",
@@ -5693,39 +5781,6 @@
       "norm_label": "typescript layout",
       "source_file": "AGENTS.md",
       "source_location": "L49"
-    },
-    {
-      "id": "bit_and_byte_ideas_website_readme_codeblock_4",
-      "label": "code:bash (pnpm test      # Vitest unit suite)",
-      "_origin": "ast",
-      "community": 93,
-      "community_name": "AGENTS.md",
-      "file_type": "document",
-      "norm_label": "code:bash (pnpm test      # vitest unit suite)",
-      "source_file": "README.md",
-      "source_location": "L44"
-    },
-    {
-      "id": "bit_and_byte_ideas_website_readme_codeblock_5",
-      "label": "code:bash (pnpm test hero.test.tsx)",
-      "_origin": "ast",
-      "community": 93,
-      "community_name": "AGENTS.md",
-      "file_type": "document",
-      "norm_label": "code:bash (pnpm test hero.test.tsx)",
-      "source_file": "README.md",
-      "source_location": "L51"
-    },
-    {
-      "id": "bit_and_byte_ideas_website_readme_tests",
-      "label": "Tests",
-      "_origin": "ast",
-      "community": 93,
-      "community_name": "AGENTS.md",
-      "file_type": "document",
-      "norm_label": "tests",
-      "source_file": "README.md",
-      "source_location": "L42"
     },
     {
       "id": "public_assets_bit_byte_ideas_full_logo_brand",
@@ -9667,6 +9722,30 @@
       "weight": 1.0
     },
     {
+      "source": "scripts_generate_security_txt",
+      "target": "ref_node_fs",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "scripts/generate-security-txt.mjs",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_generate_security_txt",
+      "target": "ref_node_path",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "scripts/generate-security-txt.mjs",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
       "source": "scripts_generate_sitemap",
       "target": "ref_node_fs",
       "relation": "imports_from",
@@ -11256,6 +11335,17 @@
       "context": "import",
       "source_file": "vite.config.ts",
       "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_generate_security_txt",
+      "target": "docref_rfc_9116",
+      "relation": "cites",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/generate-security-txt.mjs",
+      "source_location": "L1",
       "weight": 1.0
     },
     {
@@ -13888,6 +13978,39 @@
       "weight": 1.0
     },
     {
+      "source": "scripts_generate_security_txt",
+      "target": "scripts_generate_security_txt_out_dir",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/generate-security-txt.mjs",
+      "source_location": "L15",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_generate_security_txt",
+      "target": "scripts_generate_security_txt_out",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/generate-security-txt.mjs",
+      "source_location": "L16",
+      "weight": 1.0
+    },
+    {
+      "source": "scripts_generate_security_txt",
+      "target": "scripts_generate_security_txt_expires",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "scripts/generate-security-txt.mjs",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
       "source": "scripts_generate_sitemap",
       "target": "scripts_generate_sitemap_lastmod",
       "relation": "contains",
@@ -16372,5 +16495,5 @@
       "source_file": "playwright.config.ts"
     }
   ],
-  "built_at_commit": "182963f319fc261195b1741ed294d2137eafbb6e"
+  "built_at_commit": "bbbf4e37fd3209eb919dca6172d694d2ddbb7e09"
 }

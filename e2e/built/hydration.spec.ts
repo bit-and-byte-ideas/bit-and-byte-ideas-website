@@ -119,6 +119,19 @@ test.describe('Production build under the production CSP', () => {
     });
   }
 
+  test('security.txt names a contact and expires within a year', async ({ request }) => {
+    const response = await request.get('/.well-known/security.txt');
+    expect(response.status()).toBe(200);
+    expect(response.headers()['content-type']).toContain('text/plain');
+    const body = await response.text();
+    expect(body).toContain('Contact: mailto:info@bitandbyteideas.com');
+    expect(body).toContain('Canonical: https://www.bitandbyteideas.com/.well-known/security.txt');
+    const expires = Date.parse(body.match(/^Expires: (.+)$/m)?.[1] ?? '');
+    const yearFromNow = Date.now() + 365 * 24 * 60 * 60 * 1000;
+    expect(expires).toBeGreaterThan(Date.now());
+    expect(expires).toBeLessThan(yearFromNow);
+  });
+
   test('unknown paths return a real 404 with the branded page', async ({ page }) => {
     const response = await page.goto('/does-not-exist');
     expect(response?.status()).toBe(404);
