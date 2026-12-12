@@ -15,6 +15,17 @@ export const emptyContactValues: ContactValues = {
 /** Field order, used to focus the first invalid field. */
 export const contactFieldOrder: ContactFieldName[] = ['name', 'email', 'phone', 'service', 'message'];
 
+/**
+ * Longest value each text field accepts, applied as `maxLength` on the inputs. Generous for
+ * real enquiries; keeps oversized spam out of HubSpot.
+ */
+export const contactFieldMaxLength = {
+  name: 100,
+  email: 254,
+  phone: 30,
+  message: 5000,
+} as const satisfies Partial<Record<ContactFieldName, number>>;
+
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const minPhoneDigits = 10;
 
@@ -96,3 +107,26 @@ export async function submitToHubSpot(
     return false;
   }
 }
+
+/**
+ * Whether this build sends submissions to HubSpot. Only production builds do
+ * (`VITE_SITE_ENV=production`, set in deploy-app-prod.yaml), so the public dev site, CI builds
+ * and local runs never create real contacts. The Playwright dev server sets
+ * `VITE_HUBSPOT_SUBMISSIONS=on` and intercepts the request before it leaves the browser.
+ */
+export const hubSpotSubmissionsEnabled =
+  import.meta.env.VITE_SITE_ENV === 'production' ||
+  import.meta.env.VITE_HUBSPOT_SUBMISSIONS === 'on';
+
+/** Stands in for HubSpot outside production: logs what would be sent and reports success. */
+export async function previewSubmission(submission: HubSpotSubmission): Promise<boolean> {
+  console.info('[contact-form] Not sent: HubSpot submissions run only in production builds.', submission);
+  return true;
+}
+
+export type SubmitContact = (submission: HubSpotSubmission) => Promise<boolean>;
+
+/** The submit used by the contact form: HubSpot in production, a logged preview elsewhere. */
+export const submitContact: SubmitContact = hubSpotSubmissionsEnabled
+  ? (submission) => submitToHubSpot(submission)
+  : previewSubmission;

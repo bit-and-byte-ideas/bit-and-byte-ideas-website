@@ -4,12 +4,14 @@ import { businessInfo, mailtoHref } from '../content/business-info';
 import { contactForm, serviceOptions, type ContactFieldName } from '../content/contact';
 import {
   buildHubSpotSubmission,
+  contactFieldMaxLength,
   contactFieldOrder,
   emptyContactValues,
-  submitToHubSpot,
+  submitContact,
   validateContact,
   type ContactErrors,
   type ContactValues,
+  type SubmitContact,
 } from '../lib/contact-submission';
 import './contact-form.css';
 
@@ -17,8 +19,8 @@ type Status = 'idle' | 'submitting' | 'success' | 'error';
 type FieldElement = HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement;
 
 interface ContactFormProps {
-  /** Injected in tests; defaults to the real HubSpot submission. */
-  submit?: typeof submitToHubSpot;
+  /** Injected in tests; defaults to HubSpot in production builds and a logged preview elsewhere. */
+  submit?: SubmitContact;
 }
 
 /** Reads a valid `?service=` value from the URL, so a service card can preselect its service. */
@@ -27,7 +29,7 @@ function serviceFromSearch(search: string): string | null {
   return serviceOptions.some((option) => option.value === value) ? value : null;
 }
 
-export function ContactForm({ submit = submitToHubSpot }: ContactFormProps) {
+export function ContactForm({ submit = submitContact }: ContactFormProps) {
   const { search } = useLocation();
   const baseId = useId();
   const [values, setValues] = useState<ContactValues>(emptyContactValues);
@@ -153,12 +155,24 @@ export function ContactForm({ submit = submitToHubSpot }: ContactFormProps) {
       <div className="contact-form-row">
         <div className="contact-form-field">
           {label('name')}
-          <input type="text" autoComplete={fields.name.autoComplete} required {...fieldProps('name')} />
+          <input
+            type="text"
+            autoComplete={fields.name.autoComplete}
+            maxLength={contactFieldMaxLength.name}
+            required
+            {...fieldProps('name')}
+          />
           {error('name')}
         </div>
         <div className="contact-form-field">
           {label('email')}
-          <input type="email" autoComplete={fields.email.autoComplete} required {...fieldProps('email')} />
+          <input
+            type="email"
+            autoComplete={fields.email.autoComplete}
+            maxLength={contactFieldMaxLength.email}
+            required
+            {...fieldProps('email')}
+          />
           {error('email')}
         </div>
       </div>
@@ -166,7 +180,12 @@ export function ContactForm({ submit = submitToHubSpot }: ContactFormProps) {
       <div className="contact-form-row contact-form-row-wide-end">
         <div className="contact-form-field">
           {label('phone', fields.phone.hint)}
-          <input type="tel" autoComplete={fields.phone.autoComplete} {...fieldProps('phone', true)} />
+          <input
+            type="tel"
+            autoComplete={fields.phone.autoComplete}
+            maxLength={contactFieldMaxLength.phone}
+            {...fieldProps('phone', true)}
+          />
           {error('phone')}
         </div>
         <div className="contact-form-field">
@@ -187,7 +206,12 @@ export function ContactForm({ submit = submitToHubSpot }: ContactFormProps) {
 
       <div className="contact-form-field">
         {label('message', fields.message.hint)}
-        <textarea rows={5} required {...fieldProps('message', true)} />
+        <textarea
+          rows={5}
+          maxLength={contactFieldMaxLength.message}
+          required
+          {...fieldProps('message', true)}
+        />
         {error('message')}
       </div>
 

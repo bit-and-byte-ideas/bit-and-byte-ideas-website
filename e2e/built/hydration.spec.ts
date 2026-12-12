@@ -110,6 +110,15 @@ test.describe('Production build under the production CSP', () => {
     expect(marker).toBe('kept');
   });
 
+  // Static Web Apps enables GitHub and Microsoft Entra sign-in on every site by default.
+  // Nothing here needs sign-in, so the config turns the providers off.
+  for (const provider of ['aad', 'github', 'twitter']) {
+    test(`built-in ${provider} sign-in is turned off`, async ({ request }) => {
+      const response = await request.get(`/.auth/login/${provider}`, { maxRedirects: 0 });
+      expect(response.status()).toBe(404);
+    });
+  }
+
   test('unknown paths return a real 404 with the branded page', async ({ page }) => {
     const response = await page.goto('/does-not-exist');
     expect(response?.status()).toBe(404);

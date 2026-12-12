@@ -4,6 +4,7 @@ import userEvent from '@testing-library/user-event';
 import { ContactForm } from './contact-form';
 import { businessInfo } from '../content/business-info';
 import { contactForm, serviceOptions } from '../content/contact';
+import { contactFieldMaxLength } from '../lib/contact-submission';
 
 function renderForm(submit = vi.fn().mockResolvedValue(true), entry = '/') {
   const Stub = createRoutesStub([{ path: '/', Component: () => <ContactForm submit={submit} /> }]);
@@ -30,6 +31,26 @@ describe('ContactForm', () => {
     const phone = screen.getByLabelText(fields.phone.label, { exact: false });
     expect(phone).not.toBeRequired();
     expect(phone).toHaveAccessibleDescription(fields.phone.hint);
+  });
+
+  it('caps the length of every text field', () => {
+    renderForm();
+    expect(screen.getByLabelText(fields.name.label)).toHaveAttribute(
+      'maxlength',
+      String(contactFieldMaxLength.name),
+    );
+    expect(screen.getByLabelText(fields.email.label)).toHaveAttribute(
+      'maxlength',
+      String(contactFieldMaxLength.email),
+    );
+    expect(screen.getByLabelText(fields.phone.label, { exact: false })).toHaveAttribute(
+      'maxlength',
+      String(contactFieldMaxLength.phone),
+    );
+    expect(screen.getByLabelText(/^Message/)).toHaveAttribute(
+      'maxlength',
+      String(contactFieldMaxLength.message),
+    );
   });
 
   it('offers every service plus "Not sure yet"', () => {

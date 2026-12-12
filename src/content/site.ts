@@ -10,7 +10,8 @@ export const site = {
   /**
    * HubSpot form that receives contact-form submissions. Both ids are public: they ship in
    * the browser request. The form must accept firstname, lastname, email, phone, message and
-   * service_interest, with CAPTCHA and consent checkboxes off.
+   * service_interest, with CAPTCHA and consent checkboxes off. Only production builds submit
+   * to it (see `hubSpotSubmissionsEnabled` in src/lib/contact-submission.ts).
    */
   hubspot: {
     portalId: '248314091',
