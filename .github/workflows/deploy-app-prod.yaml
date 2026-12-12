@@ -29,7 +29,7 @@ jobs:
     runs-on: ubuntu-latest
     environment: prod
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           # Manual runs resolve the input as a tag only, so a branch or SHA cannot be deployed.
           ref: ${{ inputs.ref && format('refs/tags/{0}', inputs.ref) || github.ref }}
