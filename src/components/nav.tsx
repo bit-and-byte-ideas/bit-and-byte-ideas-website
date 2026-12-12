@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink } from 'react-router';
 import { site } from '../content/site';
+import bandbMark from '../assets/bandb-mark.webp';
 import './nav.css';
 
 export function Nav() {
@@ -46,12 +47,15 @@ export function Nav() {
         <div className="container nav-inner">
           <Link to="/" className="logo" aria-label="Bit &amp; Byte Ideas — home" onClick={closeMenu}>
             <img
-              src="/assets/bandb-mark.webp"
+              src={bandbMark}
               alt=""
               className="logo-icon"
               aria-hidden="true"
               width="24"
               height="35"
+              // The hero text fades in from opacity 0, which Chrome leaves out of
+              // LCP, so this 4.8 KB mark is the home page's LCP image. Fetch it early.
+              fetchPriority="high"
               decoding="async"
             />
             <span className="logo-wordmark">

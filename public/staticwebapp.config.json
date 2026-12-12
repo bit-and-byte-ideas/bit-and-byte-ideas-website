@@ -4,9 +4,21 @@
     { "route": "/.auth/login/github", "statusCode": 404 },
     { "route": "/.auth/login/twitter", "statusCode": 404 },
     {
-      "route": "/assets/*.{js,css,woff2,woff}",
+      "route": "/assets/*.{js,css,woff2,woff,webp}",
       "headers": {
         "Cache-Control": "public, max-age=31536000, immutable"
+      }
+    },
+    {
+      "route": "/BandBIdeas.ico",
+      "headers": {
+        "Cache-Control": "public, max-age=86400"
+      }
+    },
+    {
+      "route": "/assets/bit_byte_ideas_full_logo.png",
+      "headers": {
+        "Cross-Origin-Resource-Policy": "cross-origin"
       }
     }
   ],
@@ -23,6 +35,7 @@
     "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
     "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
     "Cross-Origin-Opener-Policy": "same-origin",
+    "Cross-Origin-Resource-Policy": "same-origin",
     "Content-Security-Policy": "default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://cloudflareinsights.com https://api.hsforms.com; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'self'"
   }
 }
