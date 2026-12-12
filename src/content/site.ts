@@ -7,6 +7,15 @@ export const site = {
     'We build and run the websites and software small businesses need to grow — so you never have to think about the technical side. Based in San Diego, working with small businesses across the United States.',
   // Proton Calendar booking page (free 30-minute consultation).
   bookingUrl: 'https://calendar.proton.me/bookings#aNZjjs2md7QkO_9KkckJeSl3bg5cn9coDj6K7g_GOFY=',
+  /**
+   * HubSpot form that receives contact-form submissions. Both ids are public: they ship in
+   * the browser request. The form must accept firstname, lastname, email, phone, message and
+   * service_interest, with CAPTCHA and consent checkboxes off.
+   */
+  hubspot: {
+    portalId: '248314091',
+    formId: 'f99d8a52-5358-47cd-b389-75bebb1340ad',
+  },
   githubUrl: 'https://github.com/bit-and-byte-ideas',
   foundedYear: 2024,
   // Cloudflare Web Analytics beacon. The token is a public site identifier (it ships in the HTML).

@@ -149,6 +149,7 @@ export default function About() {
                 <h3 className="client-title">{item.client}</h3>
                 <p className="work-meta">{item.location}</p>
                 <p className="client-desc">{item.summary}</p>
+                {item.note && <p className="work-note">{item.note}</p>}
                 <a
                   href={item.url}
                   className="github-link"

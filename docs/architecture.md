@@ -42,8 +42,13 @@ the fixed `Nav` and `Footer` around the route `Outlet`, imports the font CSS and
 All copy and business data live in typed modules under `src/content/` — components never
 hardcode copy:
 
-- `business-info.ts` — email, response time, availability, target segment, `mailto:` href.
-- `site.ts` — site name, URL, tagline, booking URL (`bookingUrl`, Proton Calendar), GitHub URL, location (San Diego, CA).
+- `business-info.ts` — email, phone, response time, availability, target segment, `mailto:`/`tel:`/`sms:` hrefs.
+- `site.ts` — site name, URL, tagline, booking URL (`bookingUrl`, Proton Calendar), HubSpot
+  portal and form ids (`hubspot`), GitHub URL, location (San Diego, CA).
+- `contact.ts` — contact section and contact form copy, plus the service dropdown options.
+  Option values are the service `slug`s and must match the HubSpot `service_interest`
+  property's internal values.
+- `work.ts` — client work cleared for public naming, with an optional `note`.
 - `services.ts`, `process.ts`, `trust.ts`, `faq.ts`, `about.ts` — section content.
 - `seo.ts` — per-route meta builder and JSON-LD builders (Organization + WebSite graph,
   ProfessionalService with offer catalog, FAQPage).

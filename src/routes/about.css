@@ -347,6 +347,15 @@
   margin-bottom: var(--space-3);
 }
 
+/* Qualifier under a work summary, e.g. a site we maintain on someone else's platform. */
+.work-note {
+  margin: var(--space-3) 0;
+  padding-left: var(--space-3);
+  border-left: 1px solid var(--border-accent);
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+}
+
 /* ── CTA band ──────────────────────────────────────────────── */
 
 .about-cta {

@@ -17,8 +17,8 @@ Web Apps. It is a marketing and lead-generation site with four routes: the home 
   integrations, and maintenance plus hosting.
 - Answers common buyer questions in an FAQ (with FAQPage structured data).
 - Presents the founder's background on `/about` for credibility (E-E-A-T).
-- Drives two conversion paths: booking a free 30-minute call through Proton Calendar (primary) and direct
-  email (secondary).
+- Drives three conversion paths: booking a free 30-minute call through Proton Calendar (primary),
+  the contact form on the home page (sent to HubSpot), and direct email.
 
 ## Repository Purpose
 
@@ -43,5 +43,7 @@ website fast, accessible, clear for prospective clients, and aligned with the es
 ## Current Scope
 
 The application does not include authentication, a backend API, or persisted user data.
-The Proton Calendar booking integration is an external link, not an embed. If those capabilities are
+The Proton Calendar booking integration is an external link, not an embed. The contact form
+posts from the browser straight to HubSpot's form submission endpoint (`api.hsforms.com`);
+the site stores nothing. If those capabilities are
 added, update this documentation in the same pull request as the code change.

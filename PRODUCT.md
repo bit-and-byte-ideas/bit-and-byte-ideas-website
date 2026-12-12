@@ -47,8 +47,8 @@ and GitOps practices is the one architecting the client's site.
 - Engagement starts with a free 30-minute consultation booked through
   Proton Calendar (`site.bookingUrl` in `src/content/site.ts`); every project is quoted
   individually afterward — no published pricing anchors.
-- Two conversion paths: book a call via Proton Calendar, or email
-  info@bitandbyteideas.com directly. Response time is within 24 hours /
+- Conversion paths: book a call via Proton Calendar, send the contact form
+  (it creates a HubSpot contact), or email info@bitandbyteideas.com directly. Response time is within 24 hours /
   one business day.
 - Fully remote delivery; studio is based in San Diego, CA, serving clients
   across the United States.
@@ -117,8 +117,9 @@ and GitOps practices is the one architecting the client's site.
 2. Enterprise discipline, SMB accessibility — the same rigor (TDD, CI/CD,
    observability, IaC) the founder brought to fintech/energy platforms, applied
    without agency overhead or pricing opacity.
-3. Two conversion paths, kept simple — Proton Calendar booking and direct email are
-   the entire funnel; do not add friction or additional paths without cause.
+3. Conversion paths, kept simple — Proton Calendar booking, the contact form, and
+   direct email are the entire funnel; do not add friction or additional paths
+   without cause.
 4. Relationship extends past launch — the maintenance/hosting subscription is
    a core part of the offering, not an upsell afterthought.
 5. Honest scope over misleading ranges — no published pricing, because

@@ -1,5 +1,7 @@
 export interface Service {
   number: string;
+  /** Stable id: the `?service=` value that preselects the contact form, and the HubSpot option value. */
+  slug: string;
   title: string;
   description: string;
   features: string[];
@@ -9,6 +11,7 @@ export interface Service {
 export const services: Service[] = [
   {
     number: '01',
+    slug: 'website-application-development',
     title: 'Website & Application Development',
     description:
       'From a fast, polished marketing site to a full-featured application with logins, dashboards, and business logic — every website is designed around your brand, not a template, and the software behind it is built around how your business runs. Start where you are today; we architect it to grow with you.',
@@ -23,6 +26,7 @@ export const services: Service[] = [
   },
   {
     number: '02',
+    slug: 'business-automation-integrations',
     title: 'Business Automation & Integrations',
     description:
       "Stop copying the same information between tools by hand. We connect the software you already use — CRM, invoicing, forms, email, e-commerce — so information flows automatically, and build custom integrations via API when an off-the-shelf connector doesn't exist. Less manual work, fewer mistakes, more time to run your business.",
@@ -36,6 +40,7 @@ export const services: Service[] = [
   },
   {
     number: '03',
+    slug: 'maintenance-hosting',
     title: 'Maintenance + Hosting',
     description:
       'Stay focused on running your business while we handle everything technical. Monthly plans cover managed cloud hosting, security updates, dependency patches, and performance monitoring — plus keeping automations working as the tools on either end change. Peace of mind, billed monthly.',

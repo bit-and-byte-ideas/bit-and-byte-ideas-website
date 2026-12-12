@@ -41,11 +41,12 @@ test.describe('Site journey', () => {
     await expect(toggle).toHaveAttribute('aria-expanded', 'false');
   });
 
-  test('services card CTA anchors to the contact section', async ({ page }) => {
+  test('services card CTA scrolls to the contact form with its service preselected', async ({ page }) => {
     await page.goto('/');
-    const cta = page.locator('.service-card').first().getByRole('link', { name: 'Get in Touch' });
+    const cta = page.locator('.service-card').first().getByRole('link', { name: /^Get in Touch/ });
     await cta.click();
-    await expect(page).toHaveURL(/#contact$/);
+    await expect(page).toHaveURL(/\?service=website-application-development#contact$/);
     await expect(page.locator('#contact')).toBeInViewport();
+    await expect(page.getByLabel('What do you need?')).toHaveValue('website-application-development');
   });
 });

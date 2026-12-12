@@ -95,12 +95,13 @@ export const privacyPolicy: LegalDocument = {
       blocks: [
         {
           kind: 'paragraph',
-          text: 'This site has no sign-up forms or accounts. We receive personal information only in these ways:',
+          text: 'This site has no accounts or sign-ups. We receive personal information only in these ways:',
         },
         {
           kind: 'list',
           items: [
             'When you email, call, or text us: your name, email address or phone number, and whatever you choose to include in your message.',
+            'When you send the contact form: your name, email address, phone number if you give one, the service you pick, and your message go to HubSpot, our customer relationship manager, so we can reply and keep track of the conversation.',
             'When you book a call: Proton Calendar, our scheduling provider, collects your name, email address, the time you pick, and anything else you add to the booking, and shares them with us so we can hold the meeting.',
             'When you browse the site: Cloudflare Web Analytics records aggregate statistics such as the pages viewed, the referring site, browser and device type, and approximate country. It does not use cookies or similar storage on your device.',
             'When your browser loads any page: like every web host, our hosting provider receives standard technical details, such as your IP address, browser type, and the page requested, so it can deliver the site and protect it from abuse.',
@@ -144,6 +145,7 @@ export const privacyPolicy: LegalDocument = {
           items: [
             'Microsoft Azure, which hosts this website.',
             'Cloudflare, which provides our website analytics.',
+            'HubSpot, which receives contact form messages and keeps our client records.',
             'Proton, which handles call scheduling through Proton Calendar.',
             'The email, calendar, and phone services we use to talk with you.',
           ],
@@ -157,6 +159,7 @@ export const privacyPolicy: LegalDocument = {
           items: [
             { label: 'Microsoft privacy statement', href: 'https://privacy.microsoft.com/privacystatement' },
             { label: 'Cloudflare privacy policy', href: 'https://www.cloudflare.com/privacypolicy/' },
+            { label: 'HubSpot privacy policy', href: 'https://legal.hubspot.com/privacy-policy' },
             { label: 'Proton privacy policy', href: 'https://proton.me/legal/privacy' },
           ],
         },

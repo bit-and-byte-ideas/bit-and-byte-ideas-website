@@ -14,4 +14,11 @@ describe('About — recent work', () => {
       expect(link).toHaveAttribute('rel', 'noopener noreferrer');
     }
   });
+
+  it('shows the note for work we maintain but did not design', () => {
+    render(<About />);
+    for (const item of workItems.filter((work) => work.note)) {
+      expect(screen.getByText(item.note!)).toBeVisible();
+    }
+  });
 });

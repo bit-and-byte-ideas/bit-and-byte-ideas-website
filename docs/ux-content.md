@@ -35,8 +35,11 @@ There are exactly two CTA labels, in a fixed hierarchy:
 
 - **Book a Call** — primary. Always an external link to the Proton Calendar booking page, opening in a new tab.
   Rendered as the filled green button in the nav, hero, mobile menu, and about CTA band.
-- **Get in Touch** — secondary. Anchors to `#contact` (email path). Rendered as the ghost
-  button or text link.
+- **Get in Touch** — secondary. Anchors to `#contact`, where the contact form sits beside the
+  email and phone details. On a service card it adds `?service=<slug>` so the form opens with
+  that service selected. Rendered as the ghost button or text link.
+
+The contact form's own button ("Send message") is a form action, not a third CTA.
 
 Do not introduce new CTA labels for the same actions (this was SEO item M5). If the
 conversion strategy changes, update every surface in the same change.
