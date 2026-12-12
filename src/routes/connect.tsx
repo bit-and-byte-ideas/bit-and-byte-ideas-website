@@ -116,7 +116,7 @@ export default function Connect() {
             </ul>
 
             <a
-              href={site.calendlyUrl}
+              href={site.bookingUrl}
               className="btn btn-primary connect-book"
               target="_blank"
               rel="noopener noreferrer"

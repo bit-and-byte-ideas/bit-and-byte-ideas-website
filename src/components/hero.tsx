@@ -35,7 +35,7 @@ export function Hero() {
         <div className="hero-sub-row">
           <p className="hero-description">{site.heroDescription}</p>
           <div className="hero-ctas">
-            <a href={site.calendlyUrl} className="btn btn-primary" target="_blank" rel="noopener noreferrer">
+            <a href={site.bookingUrl} className="btn btn-primary" target="_blank" rel="noopener noreferrer">
               Book a Call
               <span className="sr-only"> (opens in new tab)</span>
             </a>

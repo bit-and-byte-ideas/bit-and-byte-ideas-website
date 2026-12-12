@@ -76,7 +76,7 @@ export function Nav() {
             </li>
             <li>
               <a
-                href={site.calendlyUrl}
+                href={site.bookingUrl}
                 className="nav-book"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -153,7 +153,7 @@ export function Nav() {
             </li>
             <li>
               <a
-                href={site.calendlyUrl}
+                href={site.bookingUrl}
                 className="mobile-book"
                 target="_blank"
                 rel="noopener noreferrer"

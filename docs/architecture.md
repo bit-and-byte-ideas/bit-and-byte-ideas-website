@@ -18,7 +18,7 @@ Routes are declared in `src/routes.ts` and implemented as route modules under
 | --- | --- | --- |
 | `/` | `routes/home.tsx` | Full landing journey + JSON-LD blocks |
 | `/about` | `routes/about.tsx` | Founder background (E-E-A-T) |
-| `/connect` | `routes/connect.tsx` | QR business card: call, text, email, vCard, Calendly |
+| `/connect` | `routes/connect.tsx` | QR business card: call, text, email, vCard, book a call (Proton Calendar) |
 | `*` | `routes/not-found.tsx` | Branded 404, `noindex` |
 
 `react-router.config.ts` sets `ssr: false` and
@@ -43,7 +43,7 @@ All copy and business data live in typed modules under `src/content/` — compon
 hardcode copy:
 
 - `business-info.ts` — email, response time, availability, target segment, `mailto:` href.
-- `site.ts` — site name, URL, tagline, Calendly URL, GitHub URL, location (San Diego, CA).
+- `site.ts` — site name, URL, tagline, booking URL (`bookingUrl`, Proton Calendar), GitHub URL, location (San Diego, CA).
 - `services.ts`, `process.ts`, `trust.ts`, `faq.ts`, `about.ts` — section content.
 - `seo.ts` — per-route meta builder and JSON-LD builders (Organization + WebSite graph,
   ProfessionalService with offer catalog, FAQPage).

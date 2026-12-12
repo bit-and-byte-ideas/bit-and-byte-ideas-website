@@ -1,8 +1,8 @@
 import { test, expect } from '@playwright/test';
 
-// The inline Calendly widget was removed (dead code in the Angular app).
-// "Book a Call" links directly to the external Calendly page everywhere.
-test.describe('Booking — external Calendly link', () => {
+// Booking is an external link to the Proton Calendar booking page, never an embed.
+// "Book a Call" links directly to it everywhere, opening in a new tab.
+test.describe('Booking — external Proton Calendar link', () => {
   test.beforeEach(async ({ page }) => {
     await page.goto('/');
   });
@@ -12,11 +12,11 @@ test.describe('Booking — external Calendly link', () => {
     await expect(link).toBeVisible();
   });
 
-  test('Book a Call nav link href points to external Calendly URL', async ({ page }) => {
+  test('Book a Call nav link href points to external Proton booking URL', async ({ page }) => {
     const link = page.locator('.site-nav').getByRole('link', { name: /Book a Call/i });
     await expect(link).toHaveAttribute(
       'href',
-      'https://calendly.com/carlos-barajas-bitandbyteideas/30min',
+      'https://calendar.proton.me/bookings#aNZjjs2md7QkO_9KkckJeSl3bg5cn9coDj6K7g_GOFY=',
     );
   });
 
@@ -26,11 +26,11 @@ test.describe('Booking — external Calendly link', () => {
     await expect(link).toHaveAttribute('rel', 'noopener noreferrer');
   });
 
-  test('hero primary CTA is Book a Call linking to Calendly', async ({ page }) => {
+  test('hero primary CTA is Book a Call linking to Proton booking page', async ({ page }) => {
     const cta = page.locator('.hero').getByRole('link', { name: 'Book a Call' });
     await expect(cta).toHaveAttribute(
       'href',
-      'https://calendly.com/carlos-barajas-bitandbyteideas/30min',
+      'https://calendar.proton.me/bookings#aNZjjs2md7QkO_9KkckJeSl3bg5cn9coDj6K7g_GOFY=',
     );
   });
 

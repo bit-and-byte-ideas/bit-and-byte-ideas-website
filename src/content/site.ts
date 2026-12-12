@@ -5,7 +5,8 @@ export const site = {
   heroEyebrow: 'custom-built, not templated',
   heroDescription:
     'We build and run the websites and software small businesses need to grow — so you never have to think about the technical side. Based in San Diego, working with small businesses across the United States.',
-  calendlyUrl: 'https://calendly.com/carlos-barajas-bitandbyteideas/30min',
+  // Proton Calendar booking page (free 30-minute consultation).
+  bookingUrl: 'https://calendar.proton.me/bookings#aNZjjs2md7QkO_9KkckJeSl3bg5cn9coDj6K7g_GOFY=',
   githubUrl: 'https://github.com/bit-and-byte-ideas',
   foundedYear: 2024,
   // Cloudflare Web Analytics beacon. The token is a public site identifier (it ships in the HTML).
