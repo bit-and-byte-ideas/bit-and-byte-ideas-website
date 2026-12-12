@@ -1,3 +1,4 @@
+import { Link } from 'react-router';
 import { services } from '../content/services';
 import './services.css';
 
@@ -34,9 +35,14 @@ export function Services() {
                   </li>
                 ))}
               </ul>
-              <a href="#contact" className="card-cta">
+              <Link
+                to={{ search: `?service=${service.slug}`, hash: '#contact' }}
+                preventScrollReset
+                className="card-cta"
+                aria-label={`Get in Touch about ${service.title}`}
+              >
                 Get in Touch
-              </a>
+              </Link>
             </article>
           ))}
         </div>

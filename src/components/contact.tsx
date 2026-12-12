@@ -1,5 +1,7 @@
-import { businessInfo, mailtoHref } from '../content/business-info';
+import { businessInfo, mailtoHref, smsHref, telHref } from '../content/business-info';
+import { contactSection } from '../content/contact';
 import { site } from '../content/site';
+import { ContactForm } from './contact-form';
 import './contact.css';
 
 export function Contact() {
@@ -10,19 +12,20 @@ export function Contact() {
           <div className="contact-main">
             <div className="contact-label">
               <span className="label-line" aria-hidden="true" />
-              Start a Project
+              {contactSection.label}
             </div>
             <h2 id="contact-heading" className="contact-headline">
               Ready to build
               <br />
               something <em>great?</em>
             </h2>
-            <p className="contact-sub">
-              Book a free 30-minute call, or email us what you're building, what's blocking you,
-              or just a rough idea. Either way, you'll hear back within one business day with
-              honest thoughts and a clear path forward.
-            </p>
-            <div className="contact-ctas">
+            <p className="contact-sub">{contactSection.sub}</p>
+            <ContactForm />
+          </div>
+          <aside className="contact-details" aria-label={contactSection.detailsLabel}>
+            <div className="contact-direct">
+              <h3 className="contact-direct-title">{contactSection.directLabel}</h3>
+              <p className="contact-direct-sub">{contactSection.directSub}</p>
               <a
                 href={site.bookingUrl}
                 className="btn btn-primary"
@@ -32,25 +35,42 @@ export function Contact() {
                 Book a Call
                 <span className="sr-only"> (opens in new tab)</span>
               </a>
-              <a href={mailtoHref} className="contact-btn">
-                <span>{businessInfo.email}</span>
-                <span className="btn-arrow" aria-hidden="true">
-                  ↗
-                </span>
+            </div>
+            <div className="detail-item">
+              <span className="detail-label">{contactSection.emailLabel}</span>
+              <a href={mailtoHref} className="detail-value detail-link">
+                {businessInfo.email}
               </a>
             </div>
-          </div>
-          <aside className="contact-details" aria-label="Contact details">
             <div className="detail-item">
-              <span className="detail-label">Response time</span>
+              <span className="detail-label">{contactSection.phoneLabel}</span>
+              <span className="detail-value detail-phone">
+                <a
+                  href={telHref}
+                  className="detail-link"
+                  aria-label={`${contactSection.callAction} ${businessInfo.phoneDisplay}`}
+                >
+                  {businessInfo.phoneDisplay}
+                </a>
+                <a
+                  href={smsHref}
+                  className="detail-chip"
+                  aria-label={`${contactSection.textAction} ${businessInfo.phoneDisplay}`}
+                >
+                  {contactSection.textAction}
+                </a>
+              </span>
+            </div>
+            <div className="detail-item">
+              <span className="detail-label">{contactSection.responseTimeLabel}</span>
               <span className="detail-value">{businessInfo.responseTime}</span>
             </div>
             <div className="detail-item">
-              <span className="detail-label">Availability</span>
+              <span className="detail-label">{contactSection.availabilityLabel}</span>
               <span className="detail-value">{businessInfo.availability}</span>
             </div>
             <div className="detail-item">
-              <span className="detail-label">Working with</span>
+              <span className="detail-label">{contactSection.workingWithLabel}</span>
               <span className="detail-value">{businessInfo.workingWith}</span>
             </div>
           </aside>

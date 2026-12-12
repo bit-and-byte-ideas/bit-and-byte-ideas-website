@@ -8,7 +8,12 @@
   .contact-grid {
     grid-template-columns: 3fr 2fr;
     gap: var(--space-8);
-    align-items: center;
+    align-items: start;
+  }
+
+  .contact-details {
+    position: sticky;
+    top: var(--space-8);
   }
 }
 
@@ -44,56 +49,8 @@
 
 .contact-sub {
   color: var(--text-muted);
-  max-width: 50ch;
+  max-width: 54ch;
   margin-bottom: var(--space-5);
-}
-
-.contact-ctas {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: var(--space-3);
-}
-
-.contact-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-3);
-  min-height: 48px;
-  padding: var(--space-3) var(--space-4);
-  font-family: var(--font-mono);
-  font-size: var(--text-base);
-  font-weight: 500;
-  border: 1px solid var(--border-accent);
-  border-radius: var(--radius);
-  background: var(--accent-dim);
-  color: var(--text);
-  transition:
-    border-color var(--duration-fast) var(--ease-out),
-    background-color var(--duration-fast) var(--ease-out);
-}
-
-/* The email address can't wrap, so it needs a tighter button on the narrowest phones. */
-@media (max-width: 359px) {
-  .contact-btn {
-    gap: var(--space-2);
-    padding: var(--space-3);
-    font-size: var(--text-sm);
-  }
-}
-
-.contact-btn:hover {
-  border-color: var(--accent);
-  background: var(--accent-tint);
-}
-
-.contact-btn .btn-arrow {
-  color: var(--accent);
-  transition: transform var(--duration-fast) var(--ease-out);
-}
-
-.contact-btn:hover .btn-arrow {
-  transform: translate(2px, -2px);
 }
 
 .contact-details {
@@ -128,4 +85,70 @@
 
 .detail-value {
   font-weight: 500;
+}
+
+.contact-direct {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-2);
+  padding-bottom: var(--space-4);
+  margin-bottom: var(--space-1);
+  border-bottom: 1px solid var(--border);
+}
+
+.contact-direct-title {
+  font-size: var(--text-xl);
+  font-weight: 700;
+}
+
+.contact-direct-sub {
+  color: var(--text-muted);
+  margin-bottom: var(--space-2);
+}
+
+.detail-link {
+  color: var(--text);
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-decoration-color: var(--border-accent);
+  text-underline-offset: 4px;
+  transition:
+    color var(--duration-fast) var(--ease-out),
+    text-decoration-color var(--duration-fast) var(--ease-out);
+}
+
+.detail-link:hover {
+  color: var(--soft-green);
+  text-decoration-color: currentColor;
+}
+
+.detail-phone {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+/* Compact tap target for the SMS link; padded to 44px tall for touch. */
+.detail-chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 var(--space-3);
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  letter-spacing: 0.08em;
+  color: var(--text);
+  border: 1px solid var(--border-accent);
+  border-radius: var(--radius);
+  background: var(--accent-dim);
+  transition:
+    border-color var(--duration-fast) var(--ease-out),
+    background-color var(--duration-fast) var(--ease-out);
+}
+
+.detail-chip:hover {
+  border-color: var(--accent);
+  background: var(--accent-tint);
 }

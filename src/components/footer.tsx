@@ -1,4 +1,5 @@
 import { Link } from 'react-router';
+import { businessInfo, smsHref, telHref } from '../content/business-info';
 import { legalLinks } from '../content/legal';
 import { site } from '../content/site';
 import './footer.css';
@@ -29,6 +30,15 @@ export function Footer() {
           <p className="footer-tagline">{site.tagline}</p>
           <p className="footer-location">
             {site.location.display} — serving the {site.location.areaServed}
+          </p>
+          <p className="footer-phone">
+            <a href={telHref} aria-label={`Call ${businessInfo.phoneDisplay}`}>
+              {businessInfo.phoneDisplay}
+            </a>
+            <span aria-hidden="true"> · </span>
+            <a href={smsHref} aria-label={`Text ${businessInfo.phoneDisplay}`}>
+              Text
+            </a>
           </p>
         </div>
 

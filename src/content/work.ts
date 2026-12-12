@@ -5,6 +5,8 @@ export interface WorkItem {
   url: string;
   /** Host shown as the link label, e.g. "jcbodyandpaint.com". */
   urlLabel: string;
+  /** Short qualifier shown under the summary, e.g. when we maintain a site we did not design. */
+  note?: string;
 }
 
 /** Section labels for the Recent Work block on /about. */
@@ -24,5 +26,14 @@ export const workItems: WorkItem[] = [
       'A single-page site with an online estimate request form, a photo gallery, and click-to-call and directions links.',
     url: 'https://www.jcbodyandpaint.com',
     urlLabel: 'jcbodyandpaint.com',
+  },
+  {
+    client: 'Larios Income Tax',
+    location: 'Tax preparation & immigration services — San Diego, CA and Tijuana, B.C.',
+    summary:
+      'Ongoing maintenance and updates for a site covering tax preparation, immigration services, and translations, with contact details for offices on both sides of the border.',
+    url: 'https://www.lariosincometax.com',
+    urlLabel: 'lariosincometax.com',
+    note: 'The owner launched this site on Wix before we started working together. We maintain it on that platform, so its design comes from a Wix template rather than a custom build of ours.',
   },
 ];
