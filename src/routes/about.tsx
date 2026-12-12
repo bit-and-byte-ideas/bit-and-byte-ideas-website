@@ -27,7 +27,7 @@ export default function About() {
     <article className="about" aria-label="About Carlos Barajas">
       <div className="mobile-sticky-cta">
         <a
-          href={site.calendlyUrl}
+          href={site.bookingUrl}
           className="btn btn-primary"
           target="_blank"
           rel="noopener noreferrer"
@@ -171,7 +171,7 @@ export default function About() {
           <h2 className="cta-heading">Let's Talk.</h2>
           <div className="cta-actions">
             <a
-              href={site.calendlyUrl}
+              href={site.bookingUrl}
               className="btn btn-primary"
               target="_blank"
               rel="noopener noreferrer"

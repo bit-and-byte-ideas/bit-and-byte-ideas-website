@@ -22,11 +22,11 @@ test.describe('Homepage', () => {
     await expect(link).toHaveAttribute('href', '/#services');
   });
 
-  test('nav Book a Call link opens external Calendly URL', async ({ page }) => {
+  test('nav Book a Call link opens external Proton booking URL', async ({ page }) => {
     const link = page.locator('.site-nav').getByRole('link', { name: /Book a Call/i });
     await expect(link).toHaveAttribute(
       'href',
-      'https://calendly.com/carlos-barajas-bitandbyteideas/30min',
+      'https://calendar.proton.me/bookings#aNZjjs2md7QkO_9KkckJeSl3bg5cn9coDj6K7g_GOFY=',
     );
     await expect(link).toHaveAttribute('target', '_blank');
   });

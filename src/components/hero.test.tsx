@@ -8,10 +8,10 @@ describe('Hero', () => {
     expect(screen.getByRole('heading', { level: 1 })).toHaveTextContent(/we build/i);
   });
 
-  it('renders Book a Call as the primary CTA linking to Calendly', () => {
+  it('renders Book a Call as the primary CTA linking to the booking page', () => {
     render(<Hero />);
     const primary = screen.getByRole('link', { name: /book a call/i });
-    expect(primary).toHaveAttribute('href', site.calendlyUrl);
+    expect(primary).toHaveAttribute('href', site.bookingUrl);
     expect(primary).toHaveAttribute('target', '_blank');
     expect(primary).toHaveAttribute('rel', 'noopener noreferrer');
   });

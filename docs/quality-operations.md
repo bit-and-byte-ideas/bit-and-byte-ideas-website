@@ -21,7 +21,7 @@ The pre-commit hooks run the same commands, so a passing commit implies passing 
 - Unit/component specs (Vitest + Testing Library) live beside their source. Query by
   role/label; test rendered content users depend on, content-module wiring, SEO builders,
   and UI state (nav scroll, mobile menu, FAQ accordion).
-- E2e specs (Playwright, `e2e/`) cover the conversion journey: nav links, Calendly CTA
+- E2e specs (Playwright, `e2e/`) cover the conversion journey: nav links, Proton booking CTA
   attributes, section anchors, the about page, the 404 page, the skip link, and the
   mobile menu. The dev server is started automatically by `playwright.config.ts`.
 - Built-output e2e (`e2e/built/`, `pnpm test:e2e:built`, `playwright.built.config.ts`)

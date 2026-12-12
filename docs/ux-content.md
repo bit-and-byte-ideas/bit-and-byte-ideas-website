@@ -33,7 +33,7 @@ booking or contact.
 
 There are exactly two CTA labels, in a fixed hierarchy:
 
-- **Book a Call** — primary. Always an external link to Calendly, opening in a new tab.
+- **Book a Call** — primary. Always an external link to the Proton Calendar booking page, opening in a new tab.
   Rendered as the filled green button in the nav, hero, mobile menu, and about CTA band.
 - **Get in Touch** — secondary. Anchors to `#contact` (email path). Rendered as the ghost
   button or text link.

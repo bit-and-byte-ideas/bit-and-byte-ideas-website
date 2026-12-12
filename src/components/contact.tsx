@@ -24,7 +24,7 @@ export function Contact() {
             </p>
             <div className="contact-ctas">
               <a
-                href={site.calendlyUrl}
+                href={site.bookingUrl}
                 className="btn btn-primary"
                 target="_blank"
                 rel="noopener noreferrer"

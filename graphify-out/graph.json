@@ -20,32 +20,6 @@
   },
   "nodes": [
     {
-      "id": "src_content_about_clientfit",
-      "label": "ClientFit",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "root.tsx",
-      "file_type": "code",
-      "norm_label": "clientfit",
-      "source_file": "src/content/about.ts",
-      "source_location": "L7"
-    },
-    {
-      "id": "src_content_about_techgroup",
-      "label": "TechGroup",
-      "_callable": true,
-      "_callable_class": true,
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "root.tsx",
-      "file_type": "code",
-      "norm_label": "techgroup",
-      "source_file": "src/content/about.ts",
-      "source_location": "L1"
-    },
-    {
       "id": "src_content_trust_trustitem",
       "label": "TrustItem",
       "_callable": true,
@@ -59,13 +33,52 @@
       "source_location": "L1"
     },
     {
+      "id": "src_content_about_clientfit",
+      "label": "ClientFit",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 13,
+      "community_name": "about.tsx",
+      "file_type": "code",
+      "norm_label": "clientfit",
+      "source_file": "src/content/about.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "src_content_about_techgroup",
+      "label": "TechGroup",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 13,
+      "community_name": "about.tsx",
+      "file_type": "code",
+      "norm_label": "techgroup",
+      "source_file": "src/content/about.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_content_work_workitem",
+      "label": "WorkItem",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 13,
+      "community_name": "about.tsx",
+      "file_type": "code",
+      "norm_label": "workitem",
+      "source_file": "src/content/work.ts",
+      "source_location": "L1"
+    },
+    {
       "id": "src_content_faq_faqitem",
       "label": "FaqItem",
       "_callable": true,
       "_callable_class": true,
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "faqitem",
       "source_file": "src/content/faq.ts",
@@ -78,7 +91,7 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "processstep",
       "source_file": "src/content/process.ts",
@@ -91,7 +104,7 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "pagemetaoptions",
       "source_file": "src/content/seo.ts",
@@ -104,7 +117,7 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "schemanode",
       "source_file": "src/content/seo.test.ts",
@@ -117,11 +130,11 @@
       "_callable_class": true,
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "descriptor",
       "source_file": "src/routes/meta.test.ts",
-      "source_location": "L6"
+      "source_location": "L8"
     },
     {
       "id": "src_content_services_service",
@@ -163,6 +176,70 @@
       "source_location": "L1"
     },
     {
+      "id": "src_content_legal_legalblock",
+      "label": "LegalBlock",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "connect.tsx",
+      "file_type": "code",
+      "norm_label": "legalblock",
+      "source_file": "src/content/legal.ts",
+      "source_location": "L18"
+    },
+    {
+      "id": "src_content_legal_legaldocument",
+      "label": "LegalDocument",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "connect.tsx",
+      "file_type": "code",
+      "norm_label": "legaldocument",
+      "source_file": "src/content/legal.ts",
+      "source_location": "L33"
+    },
+    {
+      "id": "src_content_legal_legallink",
+      "label": "LegalLink",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "connect.tsx",
+      "file_type": "code",
+      "norm_label": "legallink",
+      "source_file": "src/content/legal.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "src_content_legal_legalsection",
+      "label": "LegalSection",
+      "_callable": true,
+      "_callable_class": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "connect.tsx",
+      "file_type": "code",
+      "norm_label": "legalsection",
+      "source_file": "src/content/legal.ts",
+      "source_location": "L26"
+    },
+    {
+      "id": "src_components_analytics_beacon_analyticsbeacon",
+      "label": "AnalyticsBeacon()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "root.tsx",
+      "file_type": "code",
+      "norm_label": "analyticsbeacon()",
+      "source_file": "src/components/analytics-beacon.tsx",
+      "source_location": "L9"
+    },
+    {
       "id": "src_components_footer_footer",
       "label": "Footer()",
       "_callable": true,
@@ -172,7 +249,7 @@
       "file_type": "code",
       "norm_label": "footer()",
       "source_file": "src/components/footer.tsx",
-      "source_location": "L5"
+      "source_location": "L6"
     },
     {
       "id": "src_components_footer_test_renderfooter",
@@ -232,7 +309,7 @@
       "file_type": "code",
       "norm_label": "app()",
       "source_file": "src/root.tsx",
-      "source_location": "L55"
+      "source_location": "L57"
     },
     {
       "id": "src_root_errorboundary",
@@ -244,7 +321,7 @@
       "file_type": "code",
       "norm_label": "errorboundary()",
       "source_file": "src/root.tsx",
-      "source_location": "L67"
+      "source_location": "L69"
     },
     {
       "id": "src_root_layout",
@@ -256,7 +333,7 @@
       "file_type": "code",
       "norm_label": "layout()",
       "source_file": "src/root.tsx",
-      "source_location": "L34"
+      "source_location": "L35"
     },
     {
       "id": "src_root_links",
@@ -268,43 +345,31 @@
       "file_type": "code",
       "norm_label": "links()",
       "source_file": "src/root.tsx",
-      "source_location": "L25"
+      "source_location": "L26"
     },
     {
       "id": "src_routes_about_about",
       "label": "About()",
       "_callable": true,
       "_origin": "ast",
-      "community": 0,
-      "community_name": "root.tsx",
+      "community": 13,
+      "community_name": "about.tsx",
       "file_type": "code",
       "norm_label": "about()",
       "source_file": "src/routes/about.tsx",
-      "source_location": "L24"
+      "source_location": "L25"
     },
     {
       "id": "src_routes_about_splittechitem",
       "label": "splitTechItem()",
       "_callable": true,
       "_origin": "ast",
-      "community": 0,
-      "community_name": "root.tsx",
+      "community": 13,
+      "community_name": "about.tsx",
       "file_type": "code",
       "norm_label": "splittechitem()",
       "source_file": "src/routes/about.tsx",
-      "source_location": "L10"
-    },
-    {
-      "id": "scripts_block_no_verify_test_blocked",
-      "label": "blocked()",
-      "_callable": true,
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "package.json",
-      "file_type": "code",
-      "norm_label": "blocked()",
-      "source_file": "scripts/block-no-verify.test.mjs",
-      "source_location": "L8"
+      "source_location": "L11"
     },
     {
       "id": "src_components_contact_contact",
@@ -312,7 +377,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "contact()",
       "source_file": "src/components/contact.tsx",
@@ -324,7 +389,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "faq()",
       "source_file": "src/components/faq.tsx",
@@ -336,7 +401,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "process()",
       "source_file": "src/components/process.tsx",
@@ -348,7 +413,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "services()",
       "source_file": "src/components/services.tsx",
@@ -360,7 +425,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "truststrip()",
       "source_file": "src/components/trust-strip.tsx",
@@ -372,7 +437,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "faqpageschema()",
       "source_file": "src/content/seo.ts",
@@ -384,7 +449,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "organizationschema()",
       "source_file": "src/content/seo.ts",
@@ -396,7 +461,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "pagemeta()",
       "source_file": "src/content/seo.ts",
@@ -408,7 +473,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "professionalserviceschema()",
       "source_file": "src/content/seo.ts",
@@ -420,7 +485,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "tojsonldscript()",
       "source_file": "src/content/seo.ts",
@@ -432,11 +497,23 @@
       "_callable": true,
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "meta()",
       "source_file": "src/routes/about.tsx",
-      "source_location": "L15"
+      "source_location": "L16"
+    },
+    {
+      "id": "src_routes_accessibility_meta",
+      "label": "meta()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 2,
+      "community_name": "seo.ts",
+      "file_type": "code",
+      "norm_label": "meta()",
+      "source_file": "src/routes/accessibility.tsx",
+      "source_location": "L6"
     },
     {
       "id": "src_routes_connect_meta",
@@ -444,7 +521,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "meta()",
       "source_file": "src/routes/connect.tsx",
@@ -456,7 +533,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "home()",
       "source_file": "src/routes/home.tsx",
@@ -468,7 +545,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "jsonld()",
       "source_file": "src/routes/home.tsx",
@@ -480,7 +557,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "meta()",
       "source_file": "src/routes/home.tsx",
@@ -492,7 +569,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "meta()",
       "source_file": "src/routes/not-found.tsx",
@@ -504,11 +581,35 @@
       "_callable": true,
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "notfound()",
       "source_file": "src/routes/not-found.tsx",
       "source_location": "L14"
+    },
+    {
+      "id": "src_routes_privacy_meta",
+      "label": "meta()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 2,
+      "community_name": "seo.ts",
+      "file_type": "code",
+      "norm_label": "meta()",
+      "source_file": "src/routes/privacy.tsx",
+      "source_location": "L6"
+    },
+    {
+      "id": "scripts_block_no_verify_test_blocked",
+      "label": "blocked()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "block-no-verify.test.mjs",
+      "file_type": "code",
+      "norm_label": "blocked()",
+      "source_file": "scripts/block-no-verify.test.mjs",
+      "source_location": "L8"
     },
     {
       "id": "scripts_externalize_inline_scripts_htmlfiles",
@@ -583,6 +684,54 @@
       "source_location": "L64"
     },
     {
+      "id": "src_components_legal_page_block",
+      "label": "Block()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "connect.tsx",
+      "file_type": "code",
+      "norm_label": "block()",
+      "source_file": "src/components/legal-page.tsx",
+      "source_location": "L5"
+    },
+    {
+      "id": "src_components_legal_page_legalpage",
+      "label": "LegalPage()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "connect.tsx",
+      "file_type": "code",
+      "norm_label": "legalpage()",
+      "source_file": "src/components/legal-page.tsx",
+      "source_location": "L52"
+    },
+    {
+      "id": "src_components_legal_page_test_renderdoc",
+      "label": "renderDoc()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "connect.tsx",
+      "file_type": "code",
+      "norm_label": "renderdoc()",
+      "source_file": "src/components/legal-page.test.tsx",
+      "source_location": "L12"
+    },
+    {
+      "id": "src_routes_accessibility_accessibility",
+      "label": "Accessibility()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "connect.tsx",
+      "file_type": "code",
+      "norm_label": "accessibility()",
+      "source_file": "src/routes/accessibility.tsx",
+      "source_location": "L10"
+    },
+    {
       "id": "src_routes_connect_connect",
       "label": "Connect()",
       "_callable": true,
@@ -643,12 +792,24 @@
       "source_location": "L67"
     },
     {
+      "id": "src_routes_privacy_privacy",
+      "label": "Privacy()",
+      "_callable": true,
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "connect.tsx",
+      "file_type": "code",
+      "norm_label": "privacy()",
+      "source_file": "src/routes/privacy.tsx",
+      "source_location": "L10"
+    },
+    {
       "id": "e2e_built_helpers_expecthydrated",
       "label": "expectHydrated()",
       "_callable": true,
       "_origin": "ast",
       "community": 89,
-      "community_name": "hydration.spec.ts",
+      "community_name": "@playwright/test",
       "file_type": "code",
       "norm_label": "expecthydrated()",
       "source_file": "e2e/built/helpers.ts",
@@ -660,7 +821,7 @@
       "_callable": true,
       "_origin": "ast",
       "community": 89,
-      "community_name": "hydration.spec.ts",
+      "community_name": "@playwright/test",
       "file_type": "code",
       "norm_label": "recordedcspviolations()",
       "source_file": "e2e/built/helpers.ts",
@@ -672,11 +833,33 @@
       "_callable": true,
       "_origin": "ast",
       "community": 89,
-      "community_name": "hydration.spec.ts",
+      "community_name": "@playwright/test",
       "file_type": "code",
       "norm_label": "trackcspviolations()",
       "source_file": "e2e/built/helpers.ts",
       "source_location": "L4"
+    },
+    {
+      "id": "src_components_analytics_beacon",
+      "label": "analytics-beacon.tsx",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "root.tsx",
+      "file_type": "code",
+      "norm_label": "analytics-beacon.tsx",
+      "source_file": "src/components/analytics-beacon.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_analytics_beacon_test",
+      "label": "analytics-beacon.test.tsx",
+      "_origin": "ast",
+      "community": 0,
+      "community_name": "root.tsx",
+      "file_type": "code",
+      "norm_label": "analytics-beacon.test.tsx",
+      "source_file": "src/components/analytics-beacon.test.tsx",
+      "source_location": "L1"
     },
     {
       "id": "src_components_footer",
@@ -756,37 +939,15 @@
       "source_location": "L1"
     },
     {
-      "id": "src_content_about",
-      "label": "about.ts",
+      "id": "src_content_legal_legallinks",
+      "label": "legalLinks",
       "_origin": "ast",
       "community": 0,
       "community_name": "root.tsx",
       "file_type": "code",
-      "norm_label": "about.ts",
-      "source_file": "src/content/about.ts",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_content_about_about",
-      "label": "about",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "root.tsx",
-      "file_type": "code",
-      "norm_label": "about",
-      "source_file": "src/content/about.ts",
-      "source_location": "L16"
-    },
-    {
-      "id": "src_content_about_techintro",
-      "label": "techIntro",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "root.tsx",
-      "file_type": "code",
-      "norm_label": "techintro",
-      "source_file": "src/content/about.ts",
-      "source_location": "L13"
+      "norm_label": "legallinks",
+      "source_file": "src/content/legal.ts",
+      "source_location": "L58"
     },
     {
       "id": "src_content_site",
@@ -855,17 +1016,6 @@
       "source_location": "L1"
     },
     {
-      "id": "src_routes_about",
-      "label": "about.tsx",
-      "_origin": "ast",
-      "community": 0,
-      "community_name": "root.tsx",
-      "file_type": "code",
-      "norm_label": "about.tsx",
-      "source_file": "src/routes/about.tsx",
-      "source_location": "L1"
-    },
-    {
       "id": "ref_fontsource_ibm_plex_mono",
       "label": "@fontsource/ibm-plex-mono",
       "_origin": "ast",
@@ -929,7 +1079,7 @@
       "file_type": "concept",
       "norm_label": "@testing-library/react",
       "source_file": "package.json",
-      "source_location": "L39"
+      "source_location": "L40"
     },
     {
       "id": "ref_testing_library_user_event",
@@ -940,18 +1090,7 @@
       "file_type": "concept",
       "norm_label": "@testing-library/user-event",
       "source_file": "package.json",
-      "source_location": "L40"
-    },
-    {
-      "id": "eslint_config",
-      "label": "eslint.config.js",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "package.json",
-      "file_type": "code",
-      "norm_label": "eslint.config.js",
-      "source_file": "eslint.config.js",
-      "source_location": "L1"
+      "source_location": "L41"
     },
     {
       "id": "package",
@@ -1031,94 +1170,6 @@
       "source_location": "L4"
     },
     {
-      "id": "react_router_config",
-      "label": "react-router.config.ts",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "package.json",
-      "file_type": "code",
-      "norm_label": "react-router.config.ts",
-      "source_file": "react-router.config.ts",
-      "source_location": "L1"
-    },
-    {
-      "id": "scripts_block_no_verify_test",
-      "label": "block-no-verify.test.mjs",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "package.json",
-      "file_type": "code",
-      "norm_label": "block-no-verify.test.mjs",
-      "source_file": "scripts/block-no-verify.test.mjs",
-      "source_location": "L1"
-    },
-    {
-      "id": "scripts_block_no_verify_test_allowed",
-      "label": "allowed",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "package.json",
-      "file_type": "code",
-      "norm_label": "allowed",
-      "source_file": "scripts/block-no-verify.test.mjs",
-      "source_location": "L71"
-    },
-    {
-      "id": "scripts_block_no_verify_test_bypasses",
-      "label": "bypasses",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "package.json",
-      "file_type": "code",
-      "norm_label": "bypasses",
-      "source_file": "scripts/block-no-verify.test.mjs",
-      "source_location": "L15"
-    },
-    {
-      "id": "scripts_block_no_verify_test_hook",
-      "label": "hook",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "package.json",
-      "file_type": "code",
-      "norm_label": "hook",
-      "source_file": "scripts/block-no-verify.test.mjs",
-      "source_location": "L6"
-    },
-    {
-      "id": "src_routes",
-      "label": "routes.ts",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "package.json",
-      "file_type": "code",
-      "norm_label": "routes.ts",
-      "source_file": "src/routes.ts",
-      "source_location": "L1"
-    },
-    {
-      "id": "src_setuptests",
-      "label": "setupTests.ts",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "package.json",
-      "file_type": "code",
-      "norm_label": "setuptests.ts",
-      "source_file": "src/setupTests.ts",
-      "source_location": "L1"
-    },
-    {
-      "id": "vite_config",
-      "label": "vite.config.ts",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "package.json",
-      "file_type": "code",
-      "norm_label": "vite.config.ts",
-      "source_file": "vite.config.ts",
-      "source_location": "L1"
-    },
-    {
       "id": "ref_commitlint_cli",
       "label": "@commitlint/cli",
       "_origin": "ast",
@@ -1127,7 +1178,7 @@
       "file_type": "concept",
       "norm_label": "@commitlint/cli",
       "source_file": "package.json",
-      "source_location": "L32"
+      "source_location": "L33"
     },
     {
       "id": "ref_commitlint_config_conventional",
@@ -1138,62 +1189,7 @@
       "file_type": "concept",
       "norm_label": "@commitlint/config-conventional",
       "source_file": "package.json",
-      "source_location": "L33"
-    },
-    {
-      "id": "ref_eslint",
-      "label": "eslint",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "package.json",
-      "file_type": "concept",
-      "norm_label": "eslint",
-      "source_file": "package.json",
-      "source_location": "L46"
-    },
-    {
-      "id": "ref_eslint_js",
-      "label": "@eslint/js",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "package.json",
-      "file_type": "concept",
-      "norm_label": "@eslint/js",
-      "source_file": "package.json",
       "source_location": "L34"
-    },
-    {
-      "id": "ref_eslint_plugin_react_hooks",
-      "label": "eslint-plugin-react-hooks",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "package.json",
-      "file_type": "concept",
-      "norm_label": "eslint-plugin-react-hooks",
-      "source_file": "package.json",
-      "source_location": "L47"
-    },
-    {
-      "id": "ref_eslint_plugin_react_refresh",
-      "label": "eslint-plugin-react-refresh",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "package.json",
-      "file_type": "concept",
-      "norm_label": "eslint-plugin-react-refresh",
-      "source_file": "package.json",
-      "source_location": "L48"
-    },
-    {
-      "id": "ref_globals",
-      "label": "globals",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "package.json",
-      "file_type": "concept",
-      "norm_label": "globals",
-      "source_file": "package.json",
-      "source_location": "L49"
     },
     {
       "id": "ref_isbot",
@@ -1215,7 +1211,7 @@
       "file_type": "concept",
       "norm_label": "jsdom",
       "source_file": "package.json",
-      "source_location": "L50"
+      "source_location": "L51"
     },
     {
       "id": "ref_react_dom",
@@ -1227,17 +1223,6 @@
       "norm_label": "react-dom",
       "source_file": "package.json",
       "source_location": "L28"
-    },
-    {
-      "id": "ref_react_router_dev",
-      "label": "@react-router/dev",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "package.json",
-      "file_type": "concept",
-      "norm_label": "@react-router/dev",
-      "source_file": "package.json",
-      "source_location": "L36"
     },
     {
       "id": "ref_react_router_node",
@@ -1259,17 +1244,6 @@
       "file_type": "concept",
       "norm_label": "@testing-library/dom",
       "source_file": "package.json",
-      "source_location": "L37"
-    },
-    {
-      "id": "ref_testing_library_jest_dom",
-      "label": "@testing-library/jest-dom",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "package.json",
-      "file_type": "concept",
-      "norm_label": "@testing-library/jest-dom",
-      "source_file": "package.json",
       "source_location": "L38"
     },
     {
@@ -1281,7 +1255,7 @@
       "file_type": "concept",
       "norm_label": "@types/node",
       "source_file": "package.json",
-      "source_location": "L41"
+      "source_location": "L42"
     },
     {
       "id": "ref_types_react",
@@ -1292,7 +1266,7 @@
       "file_type": "concept",
       "norm_label": "@types/react",
       "source_file": "package.json",
-      "source_location": "L42"
+      "source_location": "L43"
     },
     {
       "id": "ref_types_react_dom",
@@ -1303,7 +1277,7 @@
       "file_type": "concept",
       "norm_label": "@types/react-dom",
       "source_file": "package.json",
-      "source_location": "L43"
+      "source_location": "L44"
     },
     {
       "id": "ref_typescript",
@@ -1314,51 +1288,7 @@
       "file_type": "concept",
       "norm_label": "typescript",
       "source_file": "package.json",
-      "source_location": "L51"
-    },
-    {
-      "id": "ref_typescript_eslint",
-      "label": "typescript-eslint",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "package.json",
-      "file_type": "concept",
-      "norm_label": "typescript-eslint",
-      "source_file": "package.json",
       "source_location": "L52"
-    },
-    {
-      "id": "ref_vite",
-      "label": "vite",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "package.json",
-      "file_type": "concept",
-      "norm_label": "vite",
-      "source_file": "package.json",
-      "source_location": "L53"
-    },
-    {
-      "id": "ref_vitejs_plugin_react",
-      "label": "@vitejs/plugin-react",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "package.json",
-      "file_type": "concept",
-      "norm_label": "@vitejs/plugin-react",
-      "source_file": "package.json",
-      "source_location": "L44"
-    },
-    {
-      "id": "ref_vitest",
-      "label": "vitest",
-      "_origin": "ast",
-      "community": 1,
-      "community_name": "package.json",
-      "file_type": "concept",
-      "norm_label": "vitest",
-      "source_file": "package.json",
-      "source_location": "L54"
     },
     {
       "id": "ref_vitest_coverage_v8",
@@ -1369,7 +1299,7 @@
       "file_type": "concept",
       "norm_label": "@vitest/coverage-v8",
       "source_file": "package.json",
-      "source_location": "L45"
+      "source_location": "L46"
     },
     {
       "id": "product",
@@ -1393,7 +1323,7 @@
       "node_kind": "heading",
       "norm_label": "accessibility & inclusion",
       "source_file": "PRODUCT.md",
-      "source_location": "L112"
+      "source_location": "L127"
     },
     {
       "id": "product_brand_commitments",
@@ -1405,7 +1335,7 @@
       "node_kind": "heading",
       "norm_label": "brand commitments",
       "source_file": "PRODUCT.md",
-      "source_location": "L76"
+      "source_location": "L86"
     },
     {
       "id": "product_capabilities_and_constraints",
@@ -1417,7 +1347,7 @@
       "node_kind": "heading",
       "norm_label": "capabilities and constraints",
       "source_file": "PRODUCT.md",
-      "source_location": "L58"
+      "source_location": "L60"
     },
     {
       "id": "product_evidence_on_hand",
@@ -1429,7 +1359,7 @@
       "node_kind": "heading",
       "norm_label": "evidence on hand",
       "source_file": "PRODUCT.md",
-      "source_location": "L88"
+      "source_location": "L98"
     },
     {
       "id": "product_operating_context",
@@ -1441,7 +1371,7 @@
       "node_kind": "heading",
       "norm_label": "operating context",
       "source_file": "PRODUCT.md",
-      "source_location": "L43"
+      "source_location": "L45"
     },
     {
       "id": "product_platform",
@@ -1465,7 +1395,7 @@
       "node_kind": "heading",
       "norm_label": "positioning",
       "source_file": "PRODUCT.md",
-      "source_location": "L34"
+      "source_location": "L36"
     },
     {
       "id": "product_product",
@@ -1489,7 +1419,7 @@
       "node_kind": "heading",
       "norm_label": "product principles",
       "source_file": "PRODUCT.md",
-      "source_location": "L98"
+      "source_location": "L111"
     },
     {
       "id": "product_product_purpose",
@@ -1928,6 +1858,94 @@
       "source_location": "L41"
     },
     {
+      "id": "src_content_about",
+      "label": "about.ts",
+      "_origin": "ast",
+      "community": 13,
+      "community_name": "about.tsx",
+      "file_type": "code",
+      "norm_label": "about.ts",
+      "source_file": "src/content/about.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_content_about_about",
+      "label": "about",
+      "_origin": "ast",
+      "community": 13,
+      "community_name": "about.tsx",
+      "file_type": "code",
+      "norm_label": "about",
+      "source_file": "src/content/about.ts",
+      "source_location": "L16"
+    },
+    {
+      "id": "src_content_about_techintro",
+      "label": "techIntro",
+      "_origin": "ast",
+      "community": 13,
+      "community_name": "about.tsx",
+      "file_type": "code",
+      "norm_label": "techintro",
+      "source_file": "src/content/about.ts",
+      "source_location": "L13"
+    },
+    {
+      "id": "src_content_work",
+      "label": "work.ts",
+      "_origin": "ast",
+      "community": 13,
+      "community_name": "about.tsx",
+      "file_type": "code",
+      "norm_label": "work.ts",
+      "source_file": "src/content/work.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_content_work_workitems",
+      "label": "workItems",
+      "_origin": "ast",
+      "community": 13,
+      "community_name": "about.tsx",
+      "file_type": "code",
+      "norm_label": "workitems",
+      "source_file": "src/content/work.ts",
+      "source_location": "L19"
+    },
+    {
+      "id": "src_content_work_worksection",
+      "label": "workSection",
+      "_origin": "ast",
+      "community": 13,
+      "community_name": "about.tsx",
+      "file_type": "code",
+      "norm_label": "worksection",
+      "source_file": "src/content/work.ts",
+      "source_location": "L11"
+    },
+    {
+      "id": "src_routes_about",
+      "label": "about.tsx",
+      "_origin": "ast",
+      "community": 13,
+      "community_name": "about.tsx",
+      "file_type": "code",
+      "norm_label": "about.tsx",
+      "source_file": "src/routes/about.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_routes_about_test",
+      "label": "about.test.tsx",
+      "_origin": "ast",
+      "community": 13,
+      "community_name": "about.tsx",
+      "file_type": "code",
+      "norm_label": "about.test.tsx",
+      "source_file": "src/routes/about.test.tsx",
+      "source_location": "L1"
+    },
+    {
       "id": "tsconfig",
       "label": "tsconfig.json",
       "_origin": "ast",
@@ -2006,7 +2024,7 @@
       "label": "faq.tsx",
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "faq.tsx",
       "source_file": "src/components/faq.tsx",
@@ -2017,7 +2035,7 @@
       "label": "faq.test.tsx",
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "faq.test.tsx",
       "source_file": "src/components/faq.test.tsx",
@@ -2028,7 +2046,7 @@
       "label": "process.tsx",
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "process.tsx",
       "source_file": "src/components/process.tsx",
@@ -2039,7 +2057,7 @@
       "label": "services.tsx",
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "services.tsx",
       "source_file": "src/components/services.tsx",
@@ -2050,7 +2068,7 @@
       "label": "services.test.tsx",
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "services.test.tsx",
       "source_file": "src/components/services.test.tsx",
@@ -2061,7 +2079,7 @@
       "label": "faq.ts",
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "faq.ts",
       "source_file": "src/content/faq.ts",
@@ -2072,7 +2090,7 @@
       "label": "faqCategories",
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "faqcategories",
       "source_file": "src/content/faq.ts",
@@ -2083,7 +2101,7 @@
       "label": "faqItems",
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "faqitems",
       "source_file": "src/content/faq.ts",
@@ -2094,7 +2112,7 @@
       "label": "process.ts",
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "process.ts",
       "source_file": "src/content/process.ts",
@@ -2105,7 +2123,7 @@
       "label": "processSteps",
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "processsteps",
       "source_file": "src/content/process.ts",
@@ -2116,7 +2134,7 @@
       "label": "seo.ts",
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "seo.ts",
       "source_file": "src/content/seo.ts",
@@ -2127,7 +2145,7 @@
       "label": "defaultDescription",
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "defaultdescription",
       "source_file": "src/content/seo.ts",
@@ -2138,7 +2156,7 @@
       "label": "ogImage",
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "ogimage",
       "source_file": "src/content/seo.ts",
@@ -2149,7 +2167,7 @@
       "label": "postalAddress",
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "postaladdress",
       "source_file": "src/content/seo.ts",
@@ -2160,7 +2178,7 @@
       "label": "seo.test.ts",
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "seo.test.ts",
       "source_file": "src/content/seo.test.ts",
@@ -2171,7 +2189,7 @@
       "label": "services.ts",
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "services.ts",
       "source_file": "src/content/services.ts",
@@ -2182,7 +2200,7 @@
       "label": "services",
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "services",
       "source_file": "src/content/services.ts",
@@ -2193,7 +2211,7 @@
       "label": "home.tsx",
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "home.tsx",
       "source_file": "src/routes/home.tsx",
@@ -2204,7 +2222,7 @@
       "label": "meta.test.ts",
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "meta.test.ts",
       "source_file": "src/routes/meta.test.ts",
@@ -2215,22 +2233,154 @@
       "label": "routes",
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "routes",
       "source_file": "src/routes/meta.test.ts",
-      "source_location": "L12"
+      "source_location": "L14"
     },
     {
       "id": "src_routes_not_found",
       "label": "not-found.tsx",
       "_origin": "ast",
       "community": 2,
-      "community_name": "home.tsx",
+      "community_name": "seo.ts",
       "file_type": "code",
       "norm_label": "not-found.tsx",
       "source_file": "src/routes/not-found.tsx",
       "source_location": "L1"
+    },
+    {
+      "id": "scripts_block_no_verify_test",
+      "label": "block-no-verify.test.mjs",
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "block-no-verify.test.mjs",
+      "file_type": "code",
+      "norm_label": "block-no-verify.test.mjs",
+      "source_file": "scripts/block-no-verify.test.mjs",
+      "source_location": "L1"
+    },
+    {
+      "id": "scripts_block_no_verify_test_allowed",
+      "label": "allowed",
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "block-no-verify.test.mjs",
+      "file_type": "code",
+      "norm_label": "allowed",
+      "source_file": "scripts/block-no-verify.test.mjs",
+      "source_location": "L71"
+    },
+    {
+      "id": "scripts_block_no_verify_test_bypasses",
+      "label": "bypasses",
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "block-no-verify.test.mjs",
+      "file_type": "code",
+      "norm_label": "bypasses",
+      "source_file": "scripts/block-no-verify.test.mjs",
+      "source_location": "L15"
+    },
+    {
+      "id": "scripts_block_no_verify_test_hook",
+      "label": "hook",
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "block-no-verify.test.mjs",
+      "file_type": "code",
+      "norm_label": "hook",
+      "source_file": "scripts/block-no-verify.test.mjs",
+      "source_location": "L6"
+    },
+    {
+      "id": "ref_vitest",
+      "label": "vitest",
+      "_origin": "ast",
+      "community": 21,
+      "community_name": "block-no-verify.test.mjs",
+      "file_type": "concept",
+      "norm_label": "vitest",
+      "source_file": "package.json",
+      "source_location": "L55"
+    },
+    {
+      "id": "eslint_config",
+      "label": "eslint.config.js",
+      "_origin": "ast",
+      "community": 23,
+      "community_name": "eslint.config.js",
+      "file_type": "code",
+      "norm_label": "eslint.config.js",
+      "source_file": "eslint.config.js",
+      "source_location": "L1"
+    },
+    {
+      "id": "ref_eslint",
+      "label": "eslint",
+      "_origin": "ast",
+      "community": 23,
+      "community_name": "eslint.config.js",
+      "file_type": "concept",
+      "norm_label": "eslint",
+      "source_file": "package.json",
+      "source_location": "L47"
+    },
+    {
+      "id": "ref_eslint_js",
+      "label": "@eslint/js",
+      "_origin": "ast",
+      "community": 23,
+      "community_name": "eslint.config.js",
+      "file_type": "concept",
+      "norm_label": "@eslint/js",
+      "source_file": "package.json",
+      "source_location": "L35"
+    },
+    {
+      "id": "ref_eslint_plugin_react_hooks",
+      "label": "eslint-plugin-react-hooks",
+      "_origin": "ast",
+      "community": 23,
+      "community_name": "eslint.config.js",
+      "file_type": "concept",
+      "norm_label": "eslint-plugin-react-hooks",
+      "source_file": "package.json",
+      "source_location": "L48"
+    },
+    {
+      "id": "ref_eslint_plugin_react_refresh",
+      "label": "eslint-plugin-react-refresh",
+      "_origin": "ast",
+      "community": 23,
+      "community_name": "eslint.config.js",
+      "file_type": "concept",
+      "norm_label": "eslint-plugin-react-refresh",
+      "source_file": "package.json",
+      "source_location": "L49"
+    },
+    {
+      "id": "ref_globals",
+      "label": "globals",
+      "_origin": "ast",
+      "community": 23,
+      "community_name": "eslint.config.js",
+      "file_type": "concept",
+      "norm_label": "globals",
+      "source_file": "package.json",
+      "source_location": "L50"
+    },
+    {
+      "id": "ref_typescript_eslint",
+      "label": "typescript-eslint",
+      "_origin": "ast",
+      "community": 23,
+      "community_name": "eslint.config.js",
+      "file_type": "concept",
+      "norm_label": "typescript-eslint",
+      "source_file": "package.json",
+      "source_location": "L53"
     },
     {
       "id": "docs_quality_operations_build_and_deployment_assumptions",
@@ -2398,6 +2548,94 @@
       "source_location": "L19"
     },
     {
+      "id": "react_router_config",
+      "label": "react-router.config.ts",
+      "_origin": "ast",
+      "community": 24,
+      "community_name": "@react-router/dev",
+      "file_type": "code",
+      "norm_label": "react-router.config.ts",
+      "source_file": "react-router.config.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_routes",
+      "label": "routes.ts",
+      "_origin": "ast",
+      "community": 24,
+      "community_name": "@react-router/dev",
+      "file_type": "code",
+      "norm_label": "routes.ts",
+      "source_file": "src/routes.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "vite_config",
+      "label": "vite.config.ts",
+      "_origin": "ast",
+      "community": 24,
+      "community_name": "@react-router/dev",
+      "file_type": "code",
+      "norm_label": "vite.config.ts",
+      "source_file": "vite.config.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "ref_react_router_dev",
+      "label": "@react-router/dev",
+      "_origin": "ast",
+      "community": 24,
+      "community_name": "@react-router/dev",
+      "file_type": "concept",
+      "norm_label": "@react-router/dev",
+      "source_file": "package.json",
+      "source_location": "L37"
+    },
+    {
+      "id": "ref_vite",
+      "label": "vite",
+      "_origin": "ast",
+      "community": 24,
+      "community_name": "@react-router/dev",
+      "file_type": "concept",
+      "norm_label": "vite",
+      "source_file": "package.json",
+      "source_location": "L54"
+    },
+    {
+      "id": "ref_vitejs_plugin_react",
+      "label": "@vitejs/plugin-react",
+      "_origin": "ast",
+      "community": 24,
+      "community_name": "@react-router/dev",
+      "file_type": "concept",
+      "norm_label": "@vitejs/plugin-react",
+      "source_file": "package.json",
+      "source_location": "L45"
+    },
+    {
+      "id": "src_setuptests",
+      "label": "setupTests.ts",
+      "_origin": "ast",
+      "community": 25,
+      "community_name": "@testing-library/jest-dom",
+      "file_type": "code",
+      "norm_label": "setuptests.ts",
+      "source_file": "src/setupTests.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "ref_testing_library_jest_dom",
+      "label": "@testing-library/jest-dom",
+      "_origin": "ast",
+      "community": 25,
+      "community_name": "@testing-library/jest-dom",
+      "file_type": "concept",
+      "norm_label": "@testing-library/jest-dom",
+      "source_file": "package.json",
+      "source_location": "L39"
+    },
+    {
       "id": "scripts_add_noindex_header",
       "label": "add-noindex-header.mjs",
       "_origin": "ast",
@@ -2527,7 +2765,7 @@
       "file_type": "code",
       "norm_label": "lastmod",
       "source_file": "scripts/generate-sitemap.mjs",
-      "source_location": "L15"
+      "source_location": "L17"
     },
     {
       "id": "scripts_generate_sitemap_out",
@@ -2795,6 +3033,17 @@
       "source_location": "L31"
     },
     {
+      "id": "package_devdependencies_axe_core_playwright",
+      "label": "@axe-core/playwright",
+      "_origin": "ast",
+      "community": 4,
+      "community_name": "devDependencies",
+      "file_type": "code",
+      "norm_label": "@axe-core/playwright",
+      "source_file": "package.json",
+      "source_location": "L32"
+    },
+    {
       "id": "package_devdependencies_commitlint_cli",
       "label": "@commitlint/cli",
       "_origin": "ast",
@@ -2803,7 +3052,7 @@
       "file_type": "code",
       "norm_label": "@commitlint/cli",
       "source_file": "package.json",
-      "source_location": "L32"
+      "source_location": "L33"
     },
     {
       "id": "package_devdependencies_commitlint_config_conventional",
@@ -2814,7 +3063,7 @@
       "file_type": "code",
       "norm_label": "@commitlint/config-conventional",
       "source_file": "package.json",
-      "source_location": "L33"
+      "source_location": "L34"
     },
     {
       "id": "package_devdependencies_eslint",
@@ -2825,7 +3074,7 @@
       "file_type": "code",
       "norm_label": "eslint",
       "source_file": "package.json",
-      "source_location": "L46"
+      "source_location": "L47"
     },
     {
       "id": "package_devdependencies_eslint_js",
@@ -2836,7 +3085,7 @@
       "file_type": "code",
       "norm_label": "@eslint/js",
       "source_file": "package.json",
-      "source_location": "L34"
+      "source_location": "L35"
     },
     {
       "id": "package_devdependencies_eslint_plugin_react_hooks",
@@ -2847,7 +3096,7 @@
       "file_type": "code",
       "norm_label": "eslint-plugin-react-hooks",
       "source_file": "package.json",
-      "source_location": "L47"
+      "source_location": "L48"
     },
     {
       "id": "package_devdependencies_eslint_plugin_react_refresh",
@@ -2858,7 +3107,7 @@
       "file_type": "code",
       "norm_label": "eslint-plugin-react-refresh",
       "source_file": "package.json",
-      "source_location": "L48"
+      "source_location": "L49"
     },
     {
       "id": "package_devdependencies_globals",
@@ -2869,7 +3118,7 @@
       "file_type": "code",
       "norm_label": "globals",
       "source_file": "package.json",
-      "source_location": "L49"
+      "source_location": "L50"
     },
     {
       "id": "package_devdependencies_jsdom",
@@ -2880,7 +3129,7 @@
       "file_type": "code",
       "norm_label": "jsdom",
       "source_file": "package.json",
-      "source_location": "L50"
+      "source_location": "L51"
     },
     {
       "id": "package_devdependencies_playwright_test",
@@ -2891,7 +3140,7 @@
       "file_type": "code",
       "norm_label": "@playwright/test",
       "source_file": "package.json",
-      "source_location": "L35"
+      "source_location": "L36"
     },
     {
       "id": "package_devdependencies_react_router_dev",
@@ -2902,7 +3151,7 @@
       "file_type": "code",
       "norm_label": "@react-router/dev",
       "source_file": "package.json",
-      "source_location": "L36"
+      "source_location": "L37"
     },
     {
       "id": "package_devdependencies_testing_library_dom",
@@ -2913,7 +3162,7 @@
       "file_type": "code",
       "norm_label": "@testing-library/dom",
       "source_file": "package.json",
-      "source_location": "L37"
+      "source_location": "L38"
     },
     {
       "id": "package_devdependencies_testing_library_jest_dom",
@@ -2924,7 +3173,7 @@
       "file_type": "code",
       "norm_label": "@testing-library/jest-dom",
       "source_file": "package.json",
-      "source_location": "L38"
+      "source_location": "L39"
     },
     {
       "id": "package_devdependencies_testing_library_react",
@@ -2935,7 +3184,7 @@
       "file_type": "code",
       "norm_label": "@testing-library/react",
       "source_file": "package.json",
-      "source_location": "L39"
+      "source_location": "L40"
     },
     {
       "id": "package_devdependencies_testing_library_user_event",
@@ -2946,7 +3195,7 @@
       "file_type": "code",
       "norm_label": "@testing-library/user-event",
       "source_file": "package.json",
-      "source_location": "L40"
+      "source_location": "L41"
     },
     {
       "id": "package_devdependencies_types_node",
@@ -2957,7 +3206,7 @@
       "file_type": "code",
       "norm_label": "@types/node",
       "source_file": "package.json",
-      "source_location": "L41"
+      "source_location": "L42"
     },
     {
       "id": "package_devdependencies_types_react",
@@ -2968,7 +3217,7 @@
       "file_type": "code",
       "norm_label": "@types/react",
       "source_file": "package.json",
-      "source_location": "L42"
+      "source_location": "L43"
     },
     {
       "id": "package_devdependencies_types_react_dom",
@@ -2979,7 +3228,7 @@
       "file_type": "code",
       "norm_label": "@types/react-dom",
       "source_file": "package.json",
-      "source_location": "L43"
+      "source_location": "L44"
     },
     {
       "id": "package_devdependencies_typescript",
@@ -2990,7 +3239,7 @@
       "file_type": "code",
       "norm_label": "typescript",
       "source_file": "package.json",
-      "source_location": "L51"
+      "source_location": "L52"
     },
     {
       "id": "package_devdependencies_typescript_eslint",
@@ -3001,7 +3250,7 @@
       "file_type": "code",
       "norm_label": "typescript-eslint",
       "source_file": "package.json",
-      "source_location": "L52"
+      "source_location": "L53"
     },
     {
       "id": "package_devdependencies_vite",
@@ -3012,7 +3261,7 @@
       "file_type": "code",
       "norm_label": "vite",
       "source_file": "package.json",
-      "source_location": "L53"
+      "source_location": "L54"
     },
     {
       "id": "package_devdependencies_vitejs_plugin_react",
@@ -3023,7 +3272,7 @@
       "file_type": "code",
       "norm_label": "@vitejs/plugin-react",
       "source_file": "package.json",
-      "source_location": "L44"
+      "source_location": "L45"
     },
     {
       "id": "package_devdependencies_vitest",
@@ -3034,7 +3283,7 @@
       "file_type": "code",
       "norm_label": "vitest",
       "source_file": "package.json",
-      "source_location": "L54"
+      "source_location": "L55"
     },
     {
       "id": "package_devdependencies_vitest_coverage_v8",
@@ -3045,7 +3294,7 @@
       "file_type": "code",
       "norm_label": "@vitest/coverage-v8",
       "source_file": "package.json",
-      "source_location": "L45"
+      "source_location": "L46"
     },
     {
       "id": "src_components_contact",
@@ -3057,6 +3306,39 @@
       "norm_label": "contact.tsx",
       "source_file": "src/components/contact.tsx",
       "source_location": "L1"
+    },
+    {
+      "id": "src_components_legal_page",
+      "label": "legal-page.tsx",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "connect.tsx",
+      "file_type": "code",
+      "norm_label": "legal-page.tsx",
+      "source_file": "src/components/legal-page.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_legal_page_test",
+      "label": "legal-page.test.tsx",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "connect.tsx",
+      "file_type": "code",
+      "norm_label": "legal-page.test.tsx",
+      "source_file": "src/components/legal-page.test.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_components_legal_page_test_documents",
+      "label": "documents",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "connect.tsx",
+      "file_type": "code",
+      "norm_label": "documents",
+      "source_file": "src/components/legal-page.test.tsx",
+      "source_location": "L7"
     },
     {
       "id": "src_content_business_info",
@@ -3147,6 +3429,61 @@
       "source_location": "L8"
     },
     {
+      "id": "src_content_legal",
+      "label": "legal.ts",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "connect.tsx",
+      "file_type": "code",
+      "norm_label": "legal.ts",
+      "source_file": "src/content/legal.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_content_legal_accessibilitystatement",
+      "label": "accessibilityStatement",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "connect.tsx",
+      "file_type": "code",
+      "norm_label": "accessibilitystatement",
+      "source_file": "src/content/legal.ts",
+      "source_location": "L261"
+    },
+    {
+      "id": "src_content_legal_legalui",
+      "label": "legalUi",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "connect.tsx",
+      "file_type": "code",
+      "norm_label": "legalui",
+      "source_file": "src/content/legal.ts",
+      "source_location": "L50"
+    },
+    {
+      "id": "src_content_legal_privacypolicy",
+      "label": "privacyPolicy",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "connect.tsx",
+      "file_type": "code",
+      "norm_label": "privacypolicy",
+      "source_file": "src/content/legal.ts",
+      "source_location": "L66"
+    },
+    {
+      "id": "src_routes_accessibility",
+      "label": "accessibility.tsx",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "connect.tsx",
+      "file_type": "code",
+      "norm_label": "accessibility.tsx",
+      "source_file": "src/routes/accessibility.tsx",
+      "source_location": "L1"
+    },
+    {
       "id": "src_routes_connect",
       "label": "connect.tsx",
       "_origin": "ast",
@@ -3155,6 +3492,17 @@
       "file_type": "code",
       "norm_label": "connect.tsx",
       "source_file": "src/routes/connect.tsx",
+      "source_location": "L1"
+    },
+    {
+      "id": "src_routes_privacy",
+      "label": "privacy.tsx",
+      "_origin": "ast",
+      "community": 5,
+      "community_name": "connect.tsx",
+      "file_type": "code",
+      "norm_label": "privacy.tsx",
+      "source_file": "src/routes/privacy.tsx",
       "source_location": "L1"
     },
     {
@@ -4323,18 +4671,62 @@
       "label": "booking.spec.ts",
       "_origin": "ast",
       "community": 89,
-      "community_name": "hydration.spec.ts",
+      "community_name": "@playwright/test",
       "file_type": "code",
       "norm_label": "booking.spec.ts",
       "source_file": "e2e/booking.spec.ts",
       "source_location": "L1"
     },
     {
+      "id": "e2e_built_accessibility_spec",
+      "label": "accessibility.spec.ts",
+      "_origin": "ast",
+      "community": 89,
+      "community_name": "@playwright/test",
+      "file_type": "code",
+      "norm_label": "accessibility.spec.ts",
+      "source_file": "e2e/built/accessibility.spec.ts",
+      "source_location": "L1"
+    },
+    {
+      "id": "e2e_built_accessibility_spec_pages",
+      "label": "pages",
+      "_origin": "ast",
+      "community": 89,
+      "community_name": "@playwright/test",
+      "file_type": "code",
+      "norm_label": "pages",
+      "source_file": "e2e/built/accessibility.spec.ts",
+      "source_location": "L7"
+    },
+    {
+      "id": "e2e_built_accessibility_spec_viewports",
+      "label": "viewports",
+      "_origin": "ast",
+      "community": 89,
+      "community_name": "@playwright/test",
+      "file_type": "code",
+      "norm_label": "viewports",
+      "source_file": "e2e/built/accessibility.spec.ts",
+      "source_location": "L8"
+    },
+    {
+      "id": "e2e_built_accessibility_spec_wcagtags",
+      "label": "wcagTags",
+      "_origin": "ast",
+      "community": 89,
+      "community_name": "@playwright/test",
+      "file_type": "code",
+      "norm_label": "wcagtags",
+      "source_file": "e2e/built/accessibility.spec.ts",
+      "source_location": "L12"
+    },
+    {
       "id": "e2e_built_helpers",
       "label": "helpers.ts",
       "_origin": "ast",
       "community": 89,
-      "community_name": "hydration.spec.ts",
+      "community_name": "@playwright/test",
       "file_type": "code",
       "norm_label": "helpers.ts",
       "source_file": "e2e/built/helpers.ts",
@@ -4345,7 +4737,7 @@
       "label": "hydration.spec.ts",
       "_origin": "ast",
       "community": 89,
-      "community_name": "hydration.spec.ts",
+      "community_name": "@playwright/test",
       "file_type": "code",
       "norm_label": "hydration.spec.ts",
       "source_file": "e2e/built/hydration.spec.ts",
@@ -4356,7 +4748,7 @@
       "label": "pages",
       "_origin": "ast",
       "community": 89,
-      "community_name": "hydration.spec.ts",
+      "community_name": "@playwright/test",
       "file_type": "code",
       "norm_label": "pages",
       "source_file": "e2e/built/hydration.spec.ts",
@@ -4367,7 +4759,7 @@
       "label": "swaConfig",
       "_origin": "ast",
       "community": 89,
-      "community_name": "hydration.spec.ts",
+      "community_name": "@playwright/test",
       "file_type": "code",
       "norm_label": "swaconfig",
       "source_file": "e2e/built/hydration.spec.ts",
@@ -4378,7 +4770,7 @@
       "label": "homepage.spec.ts",
       "_origin": "ast",
       "community": 89,
-      "community_name": "hydration.spec.ts",
+      "community_name": "@playwright/test",
       "file_type": "code",
       "norm_label": "homepage.spec.ts",
       "source_file": "e2e/homepage.spec.ts",
@@ -4389,7 +4781,7 @@
       "label": "journey.spec.ts",
       "_origin": "ast",
       "community": 89,
-      "community_name": "hydration.spec.ts",
+      "community_name": "@playwright/test",
       "file_type": "code",
       "norm_label": "journey.spec.ts",
       "source_file": "e2e/journey.spec.ts",
@@ -4400,7 +4792,7 @@
       "label": "playwright.built.config.ts",
       "_origin": "ast",
       "community": 89,
-      "community_name": "hydration.spec.ts",
+      "community_name": "@playwright/test",
       "file_type": "code",
       "norm_label": "playwright.built.config.ts",
       "source_file": "playwright.built.config.ts",
@@ -4411,22 +4803,33 @@
       "label": "playwright.config.ts",
       "_origin": "ast",
       "community": 89,
-      "community_name": "hydration.spec.ts",
+      "community_name": "@playwright/test",
       "file_type": "code",
       "norm_label": "playwright.config.ts",
       "source_file": "playwright.config.ts",
       "source_location": "L1"
     },
     {
+      "id": "ref_axe_core_playwright",
+      "label": "@axe-core/playwright",
+      "_origin": "ast",
+      "community": 89,
+      "community_name": "@playwright/test",
+      "file_type": "concept",
+      "norm_label": "@axe-core/playwright",
+      "source_file": "package.json",
+      "source_location": "L32"
+    },
+    {
       "id": "ref_playwright_test",
       "label": "@playwright/test",
       "_origin": "ast",
       "community": 89,
-      "community_name": "hydration.spec.ts",
+      "community_name": "@playwright/test",
       "file_type": "concept",
       "norm_label": "@playwright/test",
       "source_file": "package.json",
-      "source_location": "L35"
+      "source_location": "L36"
     },
     {
       "id": "package_scripts",
@@ -5466,7 +5869,7 @@
       "author": null,
       "captured_at": null,
       "community": 89,
-      "community_name": "hydration.spec.ts",
+      "community_name": "@playwright/test",
       "contributor": null,
       "file_type": "code",
       "norm_label": "claude code local settings (permissions & hooks)",
@@ -5481,7 +5884,7 @@
       "author": null,
       "captured_at": null,
       "community": 89,
-      "community_name": "hydration.spec.ts",
+      "community_name": "@playwright/test",
       "contributor": null,
       "file_type": "code",
       "norm_label": "package.json project manifest",
@@ -5496,7 +5899,7 @@
       "author": null,
       "captured_at": null,
       "community": 89,
-      "community_name": "hydration.spec.ts",
+      "community_name": "@playwright/test",
       "contributor": null,
       "file_type": "code",
       "norm_label": "playwright e2e test configuration",
@@ -5511,7 +5914,7 @@
       "author": null,
       "captured_at": null,
       "community": 89,
-      "community_name": "hydration.spec.ts",
+      "community_name": "@playwright/test",
       "contributor": null,
       "file_type": "code",
       "norm_label": "pre-commit config (tofu-fmt, prettier, ng-test)",
@@ -5526,7 +5929,7 @@
       "author": null,
       "captured_at": null,
       "community": 89,
-      "community_name": "hydration.spec.ts",
+      "community_name": "@playwright/test",
       "contributor": null,
       "file_type": "rationale",
       "norm_label": "calendly external link pattern (no inline widget in prod)",
@@ -5541,7 +5944,7 @@
       "author": null,
       "captured_at": null,
       "community": 89,
-      "community_name": "hydration.spec.ts",
+      "community_name": "@playwright/test",
       "contributor": null,
       "file_type": "rationale",
       "norm_label": "pre-commit quality enforcement (tests + format)",
@@ -5565,8 +5968,8 @@
       "id": "ref_node_child_process",
       "label": "ref_node_child_process",
       "_origin": "semantic",
-      "community": 1,
-      "community_name": "package.json",
+      "community": 21,
+      "community_name": "block-no-verify.test.mjs",
       "external": true,
       "file_type": "concept",
       "norm_label": "ref_node_child_process",
@@ -5577,8 +5980,8 @@
       "id": "ref_node_url",
       "label": "ref_node_url",
       "_origin": "semantic",
-      "community": 1,
-      "community_name": "package.json",
+      "community": 21,
+      "community_name": "block-no-verify.test.mjs",
       "external": true,
       "file_type": "concept",
       "norm_label": "ref_node_url",
@@ -5696,6 +6099,30 @@
       "weight": 1.0
     },
     {
+      "source": "src_components_legal_page_legalpage",
+      "target": "src_components_legal_page_block",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/legal-page.tsx",
+      "source_location": "L117",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_legal_page_test_renderdoc",
+      "target": "src_components_legal_page_legalpage",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/legal-page.test.tsx",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
       "source": "src_root_app",
       "target": "src_components_nav_nav",
       "relation": "calls",
@@ -5704,7 +6131,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/root.tsx",
-      "source_location": "L58",
+      "source_location": "L60",
       "weight": 1.0
     },
     {
@@ -5716,7 +6143,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/root.tsx",
-      "source_location": "L62",
+      "source_location": "L64",
       "weight": 1.0
     },
     {
@@ -5728,7 +6155,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/root.tsx",
-      "source_location": "L73",
+      "source_location": "L75",
       "weight": 1.0
     },
     {
@@ -5740,7 +6167,19 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/root.tsx",
-      "source_location": "L84",
+      "source_location": "L86",
+      "weight": 1.0
+    },
+    {
+      "source": "src_root_layout",
+      "target": "src_components_analytics_beacon_analyticsbeacon",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/root.tsx",
+      "source_location": "L51",
       "weight": 1.0
     },
     {
@@ -5752,7 +6191,7 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/routes/about.tsx",
-      "source_location": "L100",
+      "source_location": "L101",
       "weight": 1.0
     },
     {
@@ -5764,7 +6203,31 @@
       "confidence_score": 1.0,
       "context": "call",
       "source_file": "src/routes/about.tsx",
-      "source_location": "L16",
+      "source_location": "L17",
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_accessibility_accessibility",
+      "target": "src_components_legal_page_legalpage",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/routes/accessibility.tsx",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_accessibility_meta",
+      "target": "src_content_seo_pagemeta",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/routes/accessibility.tsx",
+      "source_location": "L7",
       "weight": 1.0
     },
     {
@@ -5984,6 +6447,30 @@
       "weight": 1.0
     },
     {
+      "source": "src_routes_privacy_meta",
+      "target": "src_content_seo_pagemeta",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/routes/privacy.tsx",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_privacy_privacy",
+      "target": "src_components_legal_page_legalpage",
+      "relation": "calls",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/routes/privacy.tsx",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
       "source": "scripts_block_no_verify_test",
       "target": "scripts_block_no_verify_test_blocked",
       "relation": "contains",
@@ -6005,6 +6492,18 @@
       "context": "call",
       "source_file": "src/components/footer.test.tsx",
       "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_legal_page_test",
+      "target": "src_components_legal_page_test_renderdoc",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "call",
+      "source_file": "src/components/legal-page.test.tsx",
+      "source_location": "L12",
       "weight": 1.0
     },
     {
@@ -6153,7 +6652,7 @@
     },
     {
       "source": "package",
-      "target": "ref_commitlint_cli",
+      "target": "ref_axe_core_playwright",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -6165,7 +6664,7 @@
     },
     {
       "source": "package",
-      "target": "ref_commitlint_config_conventional",
+      "target": "ref_commitlint_cli",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -6177,7 +6676,7 @@
     },
     {
       "source": "package",
-      "target": "ref_eslint_js",
+      "target": "ref_commitlint_config_conventional",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -6189,7 +6688,7 @@
     },
     {
       "source": "package",
-      "target": "ref_playwright_test",
+      "target": "ref_eslint_js",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -6201,7 +6700,7 @@
     },
     {
       "source": "package",
-      "target": "ref_react_router_dev",
+      "target": "ref_playwright_test",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -6213,7 +6712,7 @@
     },
     {
       "source": "package",
-      "target": "ref_testing_library_dom",
+      "target": "ref_react_router_dev",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -6225,7 +6724,7 @@
     },
     {
       "source": "package",
-      "target": "ref_testing_library_jest_dom",
+      "target": "ref_testing_library_dom",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -6237,7 +6736,7 @@
     },
     {
       "source": "package",
-      "target": "ref_testing_library_react",
+      "target": "ref_testing_library_jest_dom",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -6249,7 +6748,7 @@
     },
     {
       "source": "package",
-      "target": "ref_testing_library_user_event",
+      "target": "ref_testing_library_react",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -6261,7 +6760,7 @@
     },
     {
       "source": "package",
-      "target": "ref_types_node",
+      "target": "ref_testing_library_user_event",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -6273,7 +6772,7 @@
     },
     {
       "source": "package",
-      "target": "ref_types_react",
+      "target": "ref_types_node",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -6285,7 +6784,7 @@
     },
     {
       "source": "package",
-      "target": "ref_types_react_dom",
+      "target": "ref_types_react",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -6297,7 +6796,7 @@
     },
     {
       "source": "package",
-      "target": "ref_vitejs_plugin_react",
+      "target": "ref_types_react_dom",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -6309,7 +6808,7 @@
     },
     {
       "source": "package",
-      "target": "ref_vitest_coverage_v8",
+      "target": "ref_vitejs_plugin_react",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -6321,7 +6820,7 @@
     },
     {
       "source": "package",
-      "target": "ref_eslint",
+      "target": "ref_vitest_coverage_v8",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -6333,7 +6832,7 @@
     },
     {
       "source": "package",
-      "target": "ref_eslint_plugin_react_hooks",
+      "target": "ref_eslint",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -6345,7 +6844,7 @@
     },
     {
       "source": "package",
-      "target": "ref_eslint_plugin_react_refresh",
+      "target": "ref_eslint_plugin_react_hooks",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -6357,7 +6856,7 @@
     },
     {
       "source": "package",
-      "target": "ref_globals",
+      "target": "ref_eslint_plugin_react_refresh",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -6369,7 +6868,7 @@
     },
     {
       "source": "package",
-      "target": "ref_jsdom",
+      "target": "ref_globals",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -6381,7 +6880,7 @@
     },
     {
       "source": "package",
-      "target": "ref_typescript",
+      "target": "ref_jsdom",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -6393,7 +6892,7 @@
     },
     {
       "source": "package",
-      "target": "ref_typescript_eslint",
+      "target": "ref_typescript",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -6405,7 +6904,7 @@
     },
     {
       "source": "package",
-      "target": "ref_vite",
+      "target": "ref_typescript_eslint",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -6417,7 +6916,7 @@
     },
     {
       "source": "package",
-      "target": "ref_vitest",
+      "target": "ref_vite",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -6425,6 +6924,54 @@
       "context": "import",
       "source_file": "package.json",
       "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "package",
+      "target": "ref_vitest",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "package.json",
+      "source_location": "L55",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_analytics_beacon",
+      "target": "src_content_site_site",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/analytics-beacon.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_analytics_beacon_test",
+      "target": "src_components_analytics_beacon_analyticsbeacon",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/analytics-beacon.test.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_analytics_beacon_test",
+      "target": "src_content_site_site",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/analytics-beacon.test.tsx",
+      "source_location": "L3",
       "weight": 1.0
     },
     {
@@ -6513,7 +7060,7 @@
     },
     {
       "source": "src_components_footer",
-      "target": "src_content_site_site",
+      "target": "src_content_legal_legallinks",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -6521,6 +7068,18 @@
       "context": "import",
       "source_file": "src/components/footer.tsx",
       "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_footer",
+      "target": "src_content_site_site",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/footer.tsx",
+      "source_location": "L3",
       "weight": 1.0
     },
     {
@@ -6569,6 +7128,126 @@
       "context": "import",
       "source_file": "src/components/hero.test.tsx",
       "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_legal_page",
+      "target": "src_content_business_info_businessinfo",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/legal-page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_legal_page",
+      "target": "src_content_business_info_mailtohref",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/legal-page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_legal_page",
+      "target": "src_content_business_info_telhref",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/legal-page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_legal_page",
+      "target": "src_content_legal_legalblock",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/legal-page.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_legal_page",
+      "target": "src_content_legal_legaldocument",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/legal-page.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_legal_page",
+      "target": "src_content_legal_legalui",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/legal-page.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_legal_page_test",
+      "target": "src_components_legal_page_legalpage",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/legal-page.test.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_legal_page_test",
+      "target": "src_content_legal_accessibilitystatement",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/legal-page.test.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_legal_page_test",
+      "target": "src_content_legal_privacypolicy",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/legal-page.test.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_legal_page_test",
+      "target": "src_content_business_info_businessinfo",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/legal-page.test.tsx",
+      "source_location": "L5",
       "weight": 1.0
     },
     {
@@ -6689,6 +7368,30 @@
       "context": "import",
       "source_file": "src/content/business-info.test.ts",
       "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_content_legal",
+      "target": "src_content_business_info_businessinfo",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/content/legal.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_content_legal",
+      "target": "src_content_site_site",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/content/legal.ts",
+      "source_location": "L2",
       "weight": 1.0
     },
     {
@@ -6848,6 +7551,18 @@
       "weight": 1.0
     },
     {
+      "source": "src_root",
+      "target": "src_components_analytics_beacon_analyticsbeacon",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/root.tsx",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
       "source": "src_routes_about",
       "target": "src_content_about_about",
       "relation": "imports",
@@ -6885,6 +7600,30 @@
     },
     {
       "source": "src_routes_about",
+      "target": "src_content_work_workitems",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/routes/about.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_about",
+      "target": "src_content_work_worksection",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/routes/about.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_about",
       "target": "src_content_seo_pagemeta",
       "relation": "imports",
       "_origin": "ast",
@@ -6892,6 +7631,78 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/routes/about.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_about_test",
+      "target": "src_routes_about_about",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/routes/about.test.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_about_test",
+      "target": "src_content_work_workitems",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/routes/about.test.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_about_test",
+      "target": "src_content_work_worksection",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/routes/about.test.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_accessibility",
+      "target": "src_components_legal_page_legalpage",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/routes/accessibility.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_accessibility",
+      "target": "src_content_legal_accessibilitystatement",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/routes/accessibility.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_accessibility",
+      "target": "src_content_seo_pagemeta",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/routes/accessibility.tsx",
       "source_location": "L4",
       "weight": 1.0
     },
@@ -7149,7 +7960,7 @@
     },
     {
       "source": "src_routes_meta_test",
-      "target": "src_routes_connect_meta",
+      "target": "src_routes_accessibility_meta",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -7161,7 +7972,7 @@
     },
     {
       "source": "src_routes_meta_test",
-      "target": "src_routes_home_meta",
+      "target": "src_routes_connect_meta",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -7173,7 +7984,7 @@
     },
     {
       "source": "src_routes_meta_test",
-      "target": "src_routes_not_found_meta",
+      "target": "src_routes_home_meta",
       "relation": "imports",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -7181,6 +7992,30 @@
       "context": "import",
       "source_file": "src/routes/meta.test.ts",
       "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_meta_test",
+      "target": "src_routes_not_found_meta",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/routes/meta.test.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_meta_test",
+      "target": "src_routes_privacy_meta",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/routes/meta.test.ts",
+      "source_location": "L6",
       "weight": 1.0
     },
     {
@@ -7196,6 +8031,42 @@
       "weight": 1.0
     },
     {
+      "source": "src_routes_privacy",
+      "target": "src_components_legal_page_legalpage",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/routes/privacy.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_privacy",
+      "target": "src_content_legal_privacypolicy",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/routes/privacy.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_privacy",
+      "target": "src_content_seo_pagemeta",
+      "relation": "imports",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/routes/privacy.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
       "source": "e2e_booking_spec",
       "target": "ref_playwright_test",
       "relation": "imports_from",
@@ -7205,6 +8076,30 @@
       "context": "import",
       "source_file": "e2e/booking.spec.ts",
       "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e2e_built_accessibility_spec",
+      "target": "ref_axe_core_playwright",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "e2e/built/accessibility.spec.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "e2e_built_accessibility_spec",
+      "target": "ref_playwright_test",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "e2e/built/accessibility.spec.ts",
+      "source_location": "L2",
       "weight": 1.0
     },
     {
@@ -7545,6 +8440,54 @@
       "weight": 1.0
     },
     {
+      "source": "src_components_analytics_beacon",
+      "target": "src_content_site",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/analytics-beacon.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_analytics_beacon_test",
+      "target": "ref_testing_library_react",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/analytics-beacon.test.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_analytics_beacon_test",
+      "target": "src_components_analytics_beacon",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/analytics-beacon.test.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_analytics_beacon_test",
+      "target": "src_content_site",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/analytics-beacon.test.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
       "source": "src_components_contact",
       "target": "src_content_business_info",
       "relation": "imports_from",
@@ -7630,7 +8573,7 @@
     },
     {
       "source": "src_components_footer",
-      "target": "src_content_site",
+      "target": "src_content_legal",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -7638,6 +8581,18 @@
       "context": "import",
       "source_file": "src/components/footer.tsx",
       "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_footer",
+      "target": "src_content_site",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/footer.tsx",
+      "source_location": "L3",
       "weight": 1.0
     },
     {
@@ -7722,6 +8677,90 @@
       "context": "import",
       "source_file": "src/components/hero.test.tsx",
       "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_legal_page",
+      "target": "src_content_business_info",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/legal-page.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_legal_page",
+      "target": "src_content_legal",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/legal-page.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_legal_page_test",
+      "target": "ref_react_router",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/legal-page.test.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_legal_page_test",
+      "target": "ref_testing_library_react",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/legal-page.test.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_legal_page_test",
+      "target": "src_components_legal_page",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/legal-page.test.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_legal_page_test",
+      "target": "src_content_legal",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/legal-page.test.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_legal_page_test",
+      "target": "src_content_business_info",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/components/legal-page.test.tsx",
+      "source_location": "L5",
       "weight": 1.0
     },
     {
@@ -7905,6 +8944,30 @@
       "weight": 1.0
     },
     {
+      "source": "src_content_legal",
+      "target": "src_content_business_info",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/content/legal.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_content_legal",
+      "target": "src_content_site",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/content/legal.ts",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
       "source": "src_content_seo",
       "target": "ref_react_router",
       "relation": "imports_from",
@@ -8040,6 +9103,18 @@
     },
     {
       "source": "src_root",
+      "target": "src_components_analytics_beacon",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/root.tsx",
+      "source_location": "L14",
+      "weight": 1.0
+    },
+    {
+      "source": "src_root",
       "target": "ref_fontsource_ibm_plex_mono",
       "relation": "imports_from",
       "_origin": "ast",
@@ -8047,7 +9122,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/root.tsx",
-      "source_location": "L17",
+      "source_location": "L18",
       "weight": 1.0
     },
     {
@@ -8059,7 +9134,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/root.tsx",
-      "source_location": "L18",
+      "source_location": "L19",
       "weight": 1.0
     },
     {
@@ -8083,7 +9158,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/root.tsx",
-      "source_location": "L22",
+      "source_location": "L23",
       "weight": 1.0
     },
     {
@@ -8095,7 +9170,7 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/root.tsx",
-      "source_location": "L23",
+      "source_location": "L24",
       "weight": 1.0
     },
     {
@@ -8149,6 +9224,18 @@
     },
     {
       "source": "src_routes_about",
+      "target": "src_content_work",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/routes/about.tsx",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_about",
       "target": "src_content_seo",
       "relation": "imports_from",
       "_origin": "ast",
@@ -8156,6 +9243,91 @@
       "confidence_score": 1.0,
       "context": "import",
       "source_file": "src/routes/about.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_about_test",
+      "target": "ref_testing_library_react",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/routes/about.test.tsx",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_about_test",
+      "target": "src_routes_about",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/routes/about.test.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_about_test",
+      "target": "src_content_work",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/routes/about.test.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_accessibility",
+      "target": "ref_react_router",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/routes/accessibility.tsx",
+      "source_location": "L1",
+      "type_only": true,
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_accessibility",
+      "target": "src_components_legal_page",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/routes/accessibility.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_accessibility",
+      "target": "src_content_legal",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/routes/accessibility.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_accessibility",
+      "target": "src_content_seo",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/routes/accessibility.tsx",
       "source_location": "L4",
       "weight": 1.0
     },
@@ -8331,7 +9503,7 @@
     },
     {
       "source": "src_routes_meta_test",
-      "target": "src_routes_connect",
+      "target": "src_routes_accessibility",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -8343,7 +9515,7 @@
     },
     {
       "source": "src_routes_meta_test",
-      "target": "src_routes_home",
+      "target": "src_routes_connect",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -8355,7 +9527,7 @@
     },
     {
       "source": "src_routes_meta_test",
-      "target": "src_routes_not_found",
+      "target": "src_routes_home",
       "relation": "imports_from",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -8363,6 +9535,30 @@
       "context": "import",
       "source_file": "src/routes/meta.test.ts",
       "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_meta_test",
+      "target": "src_routes_not_found",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/routes/meta.test.ts",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_meta_test",
+      "target": "src_routes_privacy",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/routes/meta.test.ts",
+      "source_location": "L6",
       "weight": 1.0
     },
     {
@@ -8388,6 +9584,55 @@
       "context": "import",
       "source_file": "src/routes/not-found.tsx",
       "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_privacy",
+      "target": "ref_react_router",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/routes/privacy.tsx",
+      "source_location": "L1",
+      "type_only": true,
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_privacy",
+      "target": "src_components_legal_page",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/routes/privacy.tsx",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_privacy",
+      "target": "src_content_legal",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/routes/privacy.tsx",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_privacy",
+      "target": "src_content_seo",
+      "relation": "imports_from",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "import",
+      "source_file": "src/routes/privacy.tsx",
+      "source_location": "L4",
       "weight": 1.0
     },
     {
@@ -9913,6 +11158,39 @@
       "weight": 1.0
     },
     {
+      "source": "e2e_built_accessibility_spec",
+      "target": "e2e_built_accessibility_spec_wcagtags",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "e2e/built/accessibility.spec.ts",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "e2e_built_accessibility_spec",
+      "target": "e2e_built_accessibility_spec_pages",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "e2e/built/accessibility.spec.ts",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "e2e_built_accessibility_spec",
+      "target": "e2e_built_accessibility_spec_viewports",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "e2e/built/accessibility.spec.ts",
+      "source_location": "L8",
+      "weight": 1.0
+    },
+    {
       "source": "e2e_built_helpers",
       "target": "e2e_built_helpers_recordedcspviolations",
       "relation": "contains",
@@ -10332,7 +11610,7 @@
     },
     {
       "source": "package_devdependencies",
-      "target": "package_devdependencies_commitlint_cli",
+      "target": "package_devdependencies_axe_core_playwright",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -10343,7 +11621,7 @@
     },
     {
       "source": "package_devdependencies",
-      "target": "package_devdependencies_commitlint_config_conventional",
+      "target": "package_devdependencies_commitlint_cli",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -10354,7 +11632,7 @@
     },
     {
       "source": "package_devdependencies",
-      "target": "package_devdependencies_eslint_js",
+      "target": "package_devdependencies_commitlint_config_conventional",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -10365,7 +11643,7 @@
     },
     {
       "source": "package_devdependencies",
-      "target": "package_devdependencies_playwright_test",
+      "target": "package_devdependencies_eslint_js",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -10376,7 +11654,7 @@
     },
     {
       "source": "package_devdependencies",
-      "target": "package_devdependencies_react_router_dev",
+      "target": "package_devdependencies_playwright_test",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -10387,7 +11665,7 @@
     },
     {
       "source": "package_devdependencies",
-      "target": "package_devdependencies_testing_library_dom",
+      "target": "package_devdependencies_react_router_dev",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -10398,7 +11676,7 @@
     },
     {
       "source": "package_devdependencies",
-      "target": "package_devdependencies_testing_library_jest_dom",
+      "target": "package_devdependencies_testing_library_dom",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -10409,7 +11687,7 @@
     },
     {
       "source": "package_devdependencies",
-      "target": "package_devdependencies_testing_library_react",
+      "target": "package_devdependencies_testing_library_jest_dom",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -10420,7 +11698,7 @@
     },
     {
       "source": "package_devdependencies",
-      "target": "package_devdependencies_testing_library_user_event",
+      "target": "package_devdependencies_testing_library_react",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -10431,7 +11709,7 @@
     },
     {
       "source": "package_devdependencies",
-      "target": "package_devdependencies_types_node",
+      "target": "package_devdependencies_testing_library_user_event",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -10442,7 +11720,7 @@
     },
     {
       "source": "package_devdependencies",
-      "target": "package_devdependencies_types_react",
+      "target": "package_devdependencies_types_node",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -10453,7 +11731,7 @@
     },
     {
       "source": "package_devdependencies",
-      "target": "package_devdependencies_types_react_dom",
+      "target": "package_devdependencies_types_react",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -10464,7 +11742,7 @@
     },
     {
       "source": "package_devdependencies",
-      "target": "package_devdependencies_vitejs_plugin_react",
+      "target": "package_devdependencies_types_react_dom",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -10475,7 +11753,7 @@
     },
     {
       "source": "package_devdependencies",
-      "target": "package_devdependencies_vitest_coverage_v8",
+      "target": "package_devdependencies_vitejs_plugin_react",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -10486,7 +11764,7 @@
     },
     {
       "source": "package_devdependencies",
-      "target": "package_devdependencies_eslint",
+      "target": "package_devdependencies_vitest_coverage_v8",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -10497,7 +11775,7 @@
     },
     {
       "source": "package_devdependencies",
-      "target": "package_devdependencies_eslint_plugin_react_hooks",
+      "target": "package_devdependencies_eslint",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -10508,7 +11786,7 @@
     },
     {
       "source": "package_devdependencies",
-      "target": "package_devdependencies_eslint_plugin_react_refresh",
+      "target": "package_devdependencies_eslint_plugin_react_hooks",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -10519,7 +11797,7 @@
     },
     {
       "source": "package_devdependencies",
-      "target": "package_devdependencies_globals",
+      "target": "package_devdependencies_eslint_plugin_react_refresh",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -10530,7 +11808,7 @@
     },
     {
       "source": "package_devdependencies",
-      "target": "package_devdependencies_jsdom",
+      "target": "package_devdependencies_globals",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -10541,7 +11819,7 @@
     },
     {
       "source": "package_devdependencies",
-      "target": "package_devdependencies_typescript",
+      "target": "package_devdependencies_jsdom",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -10552,7 +11830,7 @@
     },
     {
       "source": "package_devdependencies",
-      "target": "package_devdependencies_typescript_eslint",
+      "target": "package_devdependencies_typescript",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -10563,7 +11841,7 @@
     },
     {
       "source": "package_devdependencies",
-      "target": "package_devdependencies_vite",
+      "target": "package_devdependencies_typescript_eslint",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -10574,13 +11852,24 @@
     },
     {
       "source": "package_devdependencies",
-      "target": "package_devdependencies_vitest",
+      "target": "package_devdependencies_vite",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "package.json",
       "source_location": "L54",
+      "weight": 1.0
+    },
+    {
+      "source": "package_devdependencies",
+      "target": "package_devdependencies_vitest",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "package.json",
+      "source_location": "L55",
       "weight": 1.0
     },
     {
@@ -10717,13 +12006,24 @@
     },
     {
       "source": "product_product",
+      "target": "product_product_principles",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "PRODUCT.md",
+      "source_location": "L111",
+      "weight": 1.0
+    },
+    {
+      "source": "product_product",
       "target": "product_accessibility_inclusion",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "PRODUCT.md",
-      "source_location": "L112",
+      "source_location": "L127",
       "weight": 1.0
     },
     {
@@ -10745,7 +12045,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "PRODUCT.md",
-      "source_location": "L34",
+      "source_location": "L36",
       "weight": 1.0
     },
     {
@@ -10756,7 +12056,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "PRODUCT.md",
-      "source_location": "L43",
+      "source_location": "L45",
       "weight": 1.0
     },
     {
@@ -10778,7 +12078,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "PRODUCT.md",
-      "source_location": "L58",
+      "source_location": "L60",
       "weight": 1.0
     },
     {
@@ -10789,18 +12089,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "PRODUCT.md",
-      "source_location": "L76",
-      "weight": 1.0
-    },
-    {
-      "source": "product_product",
-      "target": "product_evidence_on_hand",
-      "relation": "contains",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "PRODUCT.md",
-      "source_location": "L88",
+      "source_location": "L86",
       "weight": 1.0
     },
     {
@@ -10816,7 +12105,7 @@
     },
     {
       "source": "product_product",
-      "target": "product_product_principles",
+      "target": "product_evidence_on_hand",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -11009,7 +12298,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "scripts/generate-sitemap.mjs",
-      "source_location": "L15",
+      "source_location": "L17",
       "weight": 1.0
     },
     {
@@ -11134,6 +12423,17 @@
       "weight": 1.0
     },
     {
+      "source": "src_components_analytics_beacon",
+      "target": "src_components_analytics_beacon_analyticsbeacon",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/analytics-beacon.tsx",
+      "source_location": "L9",
+      "weight": 1.0
+    },
+    {
       "source": "src_components_contact",
       "target": "src_components_contact_contact",
       "relation": "contains",
@@ -11163,7 +12463,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/components/footer.tsx",
-      "source_location": "L5",
+      "source_location": "L6",
       "weight": 1.0
     },
     {
@@ -11175,6 +12475,39 @@
       "confidence_score": 1.0,
       "source_file": "src/components/hero.tsx",
       "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_legal_page",
+      "target": "src_components_legal_page_block",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/legal-page.tsx",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_legal_page",
+      "target": "src_components_legal_page_legalpage",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/legal-page.tsx",
+      "source_location": "L52",
+      "weight": 1.0
+    },
+    {
+      "source": "src_components_legal_page_test",
+      "target": "src_components_legal_page_test_documents",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/components/legal-page.test.tsx",
+      "source_location": "L7",
       "weight": 1.0
     },
     {
@@ -11376,6 +12709,94 @@
       "weight": 1.0
     },
     {
+      "source": "src_content_legal",
+      "target": "src_content_legal_legallink",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/content/legal.ts",
+      "source_location": "L13",
+      "weight": 1.0
+    },
+    {
+      "source": "src_content_legal",
+      "target": "src_content_legal_legalblock",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/content/legal.ts",
+      "source_location": "L18",
+      "weight": 1.0
+    },
+    {
+      "source": "src_content_legal",
+      "target": "src_content_legal_legalsection",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/content/legal.ts",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "src_content_legal",
+      "target": "src_content_legal_accessibilitystatement",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/content/legal.ts",
+      "source_location": "L261",
+      "weight": 1.0
+    },
+    {
+      "source": "src_content_legal",
+      "target": "src_content_legal_legaldocument",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/content/legal.ts",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "src_content_legal",
+      "target": "src_content_legal_legalui",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/content/legal.ts",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "src_content_legal",
+      "target": "src_content_legal_legallinks",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/content/legal.ts",
+      "source_location": "L58",
+      "weight": 1.0
+    },
+    {
+      "source": "src_content_legal",
+      "target": "src_content_legal_privacypolicy",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/content/legal.ts",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
       "source": "src_content_process",
       "target": "src_content_process_processstep",
       "relation": "contains",
@@ -11574,6 +12995,39 @@
       "weight": 1.0
     },
     {
+      "source": "src_content_work",
+      "target": "src_content_work_workitem",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/content/work.ts",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "src_content_work",
+      "target": "src_content_work_worksection",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/content/work.ts",
+      "source_location": "L11",
+      "weight": 1.0
+    },
+    {
+      "source": "src_content_work",
+      "target": "src_content_work_workitems",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/content/work.ts",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
       "source": "src_root",
       "target": "src_root_links",
       "relation": "contains",
@@ -11581,7 +13035,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/root.tsx",
-      "source_location": "L25",
+      "source_location": "L26",
       "weight": 1.0
     },
     {
@@ -11592,7 +13046,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/root.tsx",
-      "source_location": "L34",
+      "source_location": "L35",
       "weight": 1.0
     },
     {
@@ -11603,7 +13057,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/root.tsx",
-      "source_location": "L55",
+      "source_location": "L57",
       "weight": 1.0
     },
     {
@@ -11614,7 +13068,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/root.tsx",
-      "source_location": "L67",
+      "source_location": "L69",
       "weight": 1.0
     },
     {
@@ -11625,7 +13079,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/routes/about.tsx",
-      "source_location": "L10",
+      "source_location": "L11",
       "weight": 1.0
     },
     {
@@ -11636,7 +13090,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/routes/about.tsx",
-      "source_location": "L15",
+      "source_location": "L16",
       "weight": 1.0
     },
     {
@@ -11647,7 +13101,29 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/routes/about.tsx",
-      "source_location": "L24",
+      "source_location": "L25",
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_accessibility",
+      "target": "src_routes_accessibility_accessibility",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/routes/accessibility.tsx",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_accessibility",
+      "target": "src_routes_accessibility_meta",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/routes/accessibility.tsx",
+      "source_location": "L6",
       "weight": 1.0
     },
     {
@@ -11757,7 +13233,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/routes/meta.test.ts",
-      "source_location": "L12",
+      "source_location": "L14",
       "weight": 1.0
     },
     {
@@ -11768,7 +13244,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "src/routes/meta.test.ts",
-      "source_location": "L6",
+      "source_location": "L8",
       "weight": 1.0
     },
     {
@@ -11791,6 +13267,28 @@
       "confidence_score": 1.0,
       "source_file": "src/routes/not-found.tsx",
       "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_privacy",
+      "target": "src_routes_privacy_privacy",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/routes/privacy.tsx",
+      "source_location": "L10",
+      "weight": 1.0
+    },
+    {
+      "source": "src_routes_privacy",
+      "target": "src_routes_privacy_meta",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/routes/privacy.tsx",
+      "source_location": "L6",
       "weight": 1.0
     },
     {
@@ -12891,5 +14389,5 @@
       "source_file": "playwright.config.ts"
     }
   ],
-  "built_at_commit": "461ba39e5ef81a6e529387839f23347daccd4a8d"
+  "built_at_commit": "f76dd646593774b36e1589fc193dd79d3ecc779d"
 }

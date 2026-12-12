@@ -58,8 +58,8 @@ describe('Privacy policy content', () => {
 
   it('opens third-party policy links in a new tab safely', () => {
     renderDoc(privacyPolicy);
-    const calendly = screen.getByRole('link', { name: /calendly privacy notice/i });
-    expect(calendly).toHaveAttribute('target', '_blank');
-    expect(calendly).toHaveAttribute('rel', 'noopener noreferrer');
+    const proton = screen.getByRole('link', { name: /proton privacy policy/i });
+    expect(proton).toHaveAttribute('target', '_blank');
+    expect(proton).toHaveAttribute('rel', 'noopener noreferrer');
   });
 });

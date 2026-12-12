@@ -24,7 +24,7 @@ describe('Nav', () => {
     );
   });
 
-  it('opens Book a Call links to Calendly in a new tab', () => {
+  it('opens Book a Call booking links in a new tab', () => {
     renderNav();
     const bookLinks = screen.getAllByRole('link', { name: /book a call/i });
     expect(bookLinks.length).toBeGreaterThan(0);

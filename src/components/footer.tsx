@@ -47,7 +47,7 @@ export function Footer() {
               <a href="/#contact">Contact</a>
             </li>
             <li>
-              <a href={site.calendlyUrl} target="_blank" rel="noopener noreferrer">
+              <a href={site.bookingUrl} target="_blank" rel="noopener noreferrer">
                 Book a Call <span aria-hidden="true">↗</span>
                 <span className="sr-only"> (opens in new tab)</span>
               </a>
