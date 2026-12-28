@@ -21,8 +21,8 @@ importers:
         specifier: ^5.3.1
         version: 5.3.1
       '@fontsource/ibm-plex-mono':
-        specifier: ^5.3.2
-        version: 5.3.2
+        specifier: ^6.0.0
+        version: 6.0.0
       '@react-router/node':
         specifier: ^8.5.5
         version: 8.5.5(react-router@8.5.5(@types/react-dom@19.3.0(@types/react@19.3.4))(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(typescript@6.0.3)
@@ -574,8 +574,8 @@ packages:
   '@fontsource-variable/public-sans@5.3.1':
     resolution: {integrity: sha512-CqFfKAccDwwTjSB+8xcAyiCbOcd9V35/Jm/X01OjmAkzTX5+MO78vw09oNfX9qxYcdEf+/wTc0X0SjcEIkMXEQ==}
 
-  '@fontsource/ibm-plex-mono@5.3.2':
-    resolution: {integrity: sha512-FTiS2Eikv25AeMo5qslJhEAV4VWzREQE37VzgXCd3ekccNCGaegEhJdj+rPTvAIxNbshImF1GzOcLFQR9d6T/w==}
+  '@fontsource/ibm-plex-mono@6.0.0':
+    resolution: {integrity: sha512-tx9ksbWJzCJLroqro+mscU1O82pkhY1EnMmzToY6GPJ+wmVPYiQfgykYzzk/XX59PP0PexpbpDZANHbidMAsQw==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -2569,7 +2569,7 @@ snapshots:
 
   '@fontsource-variable/public-sans@5.3.1': {}
 
-  '@fontsource/ibm-plex-mono@5.3.2': {}
+  '@fontsource/ibm-plex-mono@6.0.0': {}
 
   '@humanfs/core@0.19.2':
     dependencies:
